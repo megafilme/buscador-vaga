@@ -221,23 +221,6 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-atendente-angelo-sampaio-grupo-positivo-5qgamdcj": {
-      "visto": "2026-11-28",
-      "fonte": "freehire",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "api-atendente-angelo-sampaio-grupo-positivo-5qgamdcj",
-        "name": "Grupo Positivo",
-        "role": "ATENDENTE | ÂNGELO SAMPAIO",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/atendente-angelo-sampaio-grupo-positivo-5qgamdcj?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-auxiliar-de-sala-hospital-costantini-yw3kn4wv": {
       "visto": "2026-11-28",
       "fonte": "freehire",
@@ -432,11 +415,11 @@
       "categoria": "Enfermagem pediátrica/neonatal",
       "vaga": {
         "id": "api-tecnico-enfermagem-ambulatorial-curitiba-pr-pagina-de-carreira-vmfd2x72",
-        "name": "hapvidanditea (Gupy)",
+        "name": "Página de Carreira",
         "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
-        "source": "https://hapvidanditea.gupy.io/jobs/12890614?utm_source=freehire.me",
+        "source": "https://freehire.me/api/v1/go/tecnico-enfermagem-ambulatorial-curitiba-pr-pagina-de-carreira-vmfd2x72?src=web",
         "wa": "",
         "email": "",
         "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1679,7 +1662,7 @@
         "role": "(PP) Atendente de Farmácia - CENTRO | CURITIBA/PR - Exclusivo para pessoas com deficiência",
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
-        "source": "https://clamedlojas.gupy.io/jobs/12887696?utm_source=freehire.me",
+        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-centro-curitiba-pr-exclusivo-para-pessoas-com-deficiencia-clamed-lojas-ywvhwebv?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

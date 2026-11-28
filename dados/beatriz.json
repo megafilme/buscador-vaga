@@ -409,11 +409,11 @@
     },
     {
       "id": "api-tecnico-enfermagem-ambulatorial-curitiba-pr-pagina-de-carreira-vmfd2x72",
-      "name": "hapvidanditea (Gupy)",
+      "name": "Página de Carreira",
       "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://hapvidanditea.gupy.io/jobs/12890614?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/tecnico-enfermagem-ambulatorial-curitiba-pr-pagina-de-carreira-vmfd2x72?src=web",
       "wa": "",
       "email": "",
       "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -447,17 +447,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/assistente-administrativo-npj-cruzeiro-do-sul-educacional-s-a-j55oc7tv?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-atendente-angelo-sampaio-grupo-positivo-5qgamdcj",
-      "name": "Grupo Positivo",
-      "role": "ATENDENTE | ÂNGELO SAMPAIO",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-angelo-sampaio-grupo-positivo-5qgamdcj?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
