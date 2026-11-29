@@ -127,7 +127,7 @@
       "role": "Estagiário(a) de Educação Infantil - Curitiba",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://arqhuman.pandape.infojobs.com.br/Detail/3797041?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/estagiario-a-de-educacao-infantil-curitiba-arqhuman-2heznvnn?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -138,7 +138,7 @@
       "role": "Inspetor(a) de Alunos",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://editoraopet.vagas.solides.com.br/vaga/955505?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/inspetor-a-de-alunos-sefe-sistema-educacional-familia-e-escola-ltda-4tx5a77x?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -160,18 +160,7 @@
       "role": "Professor(a) Auxiliar de Educação Infantil",
       "area": "Curitiba - PR",
       "zone": "curitiba",
-      "source": "https://arqhuman.pandape.infojobs.com.br/Detail/3797062?utm_source=freehire.me",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-professor-a-regente-educacao-infantil-grupo-positivo-cjackk2w",
-      "name": "Grupo Positivo",
-      "role": "PROFESSOR(A) REGENTE EDUCAÇÃO INFANTIL",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/professor-a-regente-educacao-infantil-grupo-positivo-cjackk2w?src=web",
+      "source": "https://freehire.me/api/v1/go/professor-a-auxiliar-de-educacao-infantil-arqhuman-srkorq5j?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -182,7 +171,7 @@
       "role": "PROFESSOR (A) REGENTE EDUCAÇÃO INFANTIL - BANCO DE TALENTOS",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://colegiopositivo.gupy.io/jobs/12684017?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/professor-a-regente-educacao-infantil-banco-de-talentos-grupo-positivo-7kk5nd2c?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -204,7 +193,7 @@
       "role": "Professor Ensino Infantil (Bilíngue) - RP 20115",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://manpowergroup.pandape.infojobs.com.br/Detail/3865949?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/professor-ensino-infantil-bilingue-rp-20115-manpower-staffing-matriz-kncibja3?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -215,7 +204,7 @@
       "role": "Técnico(a) de Enfermagem – Coleta, Vacinação e Teste do Pezinho",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://dasa.pandape.infojobs.com.br/Detail/3831438?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-coleta-vacinacao-e-teste-do-pezinho-dasa-ziwzooiy?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -288,14 +277,25 @@
     },
     {
       "id": "api-tecnico-enfermagem-uti-neonatal-i-curitiba-pr-pagina-de-carreira-mc7j4lmz",
-      "name": "hapvidandi (Gupy)",
+      "name": "Página de Carreira",
       "role": "TECNICO ENFERMAGEM UTI NEONATAL I CURITIBA (PR)",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://hapvidandi.gupy.io/jobs/12895474?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/tecnico-enfermagem-uti-neonatal-i-curitiba-pr-pagina-de-carreira-mc7j4lmz?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12895474",
+      "name": "hapvidandi (Gupy)",
+      "role": "TECNICO ENFERMAGEM UTI NEONATAL I CURITIBA (PR)",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4OTU0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-auxiliar-de-sala-hospital-costantini-yw3kn4wv",
@@ -303,7 +303,7 @@
       "role": "Auxiliar de sala",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://www.empregos.com.br/vaga/11976435?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-hospital-costantini-yw3kn4wv?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -347,7 +347,7 @@
       "role": "INSPETOR(A) ESCOLAR | ÁGUA VERDE",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://positivo.gupy.io/jobs/12692506?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/inspetor-a-escolar-agua-verde-grupo-positivo-xufym4td?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -380,7 +380,7 @@
       "role": "Técnico de Enfermagem - Setor Unidade de Internação",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://www.vagas.com.br/vagas/v2839293/tecnico-de-enfermagem-setor-unidade-de-internacao?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7mjil?src=web",
       "wa": "",
       "email": "",
       "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -391,7 +391,7 @@
       "role": "Secretária Executiva",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://editoraopet.vagas.solides.com.br/vaga/943241?utm_source=freehire.me",
+      "source": "https://freehire.me/api/v1/go/secretaria-executiva-sefe-sistema-educacional-familia-e-escola-ltda-fk4an3hx?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
