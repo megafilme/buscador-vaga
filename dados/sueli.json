@@ -529,17 +529,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12868535",
-      "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia - Centro | CURITIBA/PR.",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTI4Njg1MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-pp-atendente-de-farmacia-centro-curitiba-pr-exclusivo-para-pessoas-com-deficienc",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - CENTRO | CURITIBA/PR - Exclusivo para pessoas com deficiência",
@@ -562,6 +551,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-hospital-costantini-my4uyybu",
+      "name": "Hospital Costantini",
+      "role": "Recepcionista",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-my4uyybu?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-clinica-de-cirurgia-plastica-al65r6cr",
       "name": "Clínica de Cirurgia Plástica",
       "role": "Recepcionista",
@@ -579,17 +579,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-hospital-das-nacoes-o62o5j7j?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-hospital-costantini-ho2emgi5",
-      "name": "Hospital Costantini",
-      "role": "Recepcionista",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-ho2emgi5?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1250,17 +1239,6 @@
       "area": "Pinhais, PR, Brasil",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-shopping-curitiba-curitiba-grupo-panvel-fggyow26?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-atendente-parana-vaga-afirmativa-para-pcd-grupo-panvel-3tcum3kl",
-      "name": "Grupo Panvel",
-      "role": "ATENDENTE | PARANÁ (VAGA AFIRMATIVA PARA PCD)",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-parana-vaga-afirmativa-para-pcd-grupo-panvel-3tcum3kl?src=web",
       "wa": "",
       "email": "",
       "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

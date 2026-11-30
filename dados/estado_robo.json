@@ -119,6 +119,23 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-assistente-administrativo-maple-bear-escolas-nq2hrbkn": {
+      "visto": "2026-11-30",
+      "fonte": "freehire",
+      "score": 35,
+      "categoria": "Escola — recepção/administrativo",
+      "vaga": {
+        "id": "api-assistente-administrativo-maple-bear-escolas-nq2hrbkn",
+        "name": "Maple Bear Escolas",
+        "role": "Assistente Administrativo",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/assistente-administrativo-maple-bear-escolas-nq2hrbkn?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-curitiba-novo-mundo-pr-co": {
       "visto": "2026-11-30",
       "fonte": "freehire",
@@ -442,6 +459,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "gupy-12962094": {
+      "visto": "2026-11-30",
+      "fonte": "gupy",
+      "score": 90,
+      "categoria": "Escola / educação infantil",
+      "vaga": {
+        "id": "gupy-12962094",
+        "name": "Elite",
+        "role": "Inspetor Escolar | Elite - SJP AFONSO PENA/SC",
+        "area": "São José dos Pinhais, Paraná",
+        "zone": "sjp",
+        "source": "https://elite.gupy.io/job/eyJqb2JJZCI6MTI5NjIwOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
     "gupy-12941141": {
       "visto": "2026-11-30",
       "fonte": "gupy",
@@ -454,23 +488,6 @@
         "area": "São José dos Pinhais, Paraná",
         "zone": "sjp",
         "source": "https://elite.gupy.io/job/eyJqb2JJZCI6MTI5NDExNDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12776473": {
-      "visto": "2026-11-30",
-      "fonte": "gupy",
-      "score": 90,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "gupy-12776473",
-        "name": "Elite",
-        "role": "Inspetor Escolar | Elite - SJP AFONSO PENA",
-        "area": "São José dos Pinhais, Paraná",
-        "zone": "sjp",
-        "source": "https://elite.gupy.io/job/eyJqb2JJZCI6MTI3NzY0NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -1770,23 +1787,6 @@
         "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-atendente-parana-vaga-afirmativa-para-pcd-grupo-panvel-3tcum3kl": {
-      "visto": "2026-11-30",
-      "fonte": "freehire",
-      "score": 45,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-atendente-parana-vaga-afirmativa-para-pcd-grupo-panvel-3tcum3kl",
-        "name": "Grupo Panvel",
-        "role": "ATENDENTE | PARANÁ (VAGA AFIRMATIVA PARA PCD)",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/atendente-parana-vaga-afirmativa-para-pcd-grupo-panvel-3tcum3kl?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-recepcionista-comercial-clinica-de-cirurgia-estetica-glasses-santana-costa-dgm5h": {
       "visto": "2026-11-30",
       "fonte": "freehire",
@@ -1906,6 +1906,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-hospital-costantini-my4uyybu": {
+      "visto": "2026-11-30",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-hospital-costantini-my4uyybu",
+        "name": "Hospital Costantini",
+        "role": "Recepcionista",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-my4uyybu?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-clinica-de-cirurgia-plastica-al65r6cr": {
       "visto": "2026-11-30",
       "fonte": "freehire",
@@ -1969,23 +1986,6 @@
         "area": "Curitiba, PR",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/recepcionista-hospital-das-nacoes-o62o5j7j?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-hospital-costantini-ho2emgi5": {
-      "visto": "2026-11-30",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-hospital-costantini-ho2emgi5",
-        "name": "Hospital Costantini",
-        "role": "Recepcionista",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-ho2emgi5?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -2683,23 +2683,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI3MjkzMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12868535": {
-      "visto": "2026-11-30",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "gupy-12868535",
-        "name": "CLAMED Lojas",
-        "role": "(PP) Atendente de Farmácia - Centro | CURITIBA/PR.",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTI4Njg1MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
