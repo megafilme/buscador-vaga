@@ -419,6 +419,28 @@
       "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d",
+      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
+      "role": "Técnico de Enfermagem/Centro Cirúrgico",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-de-curitiba-yjalghvy?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-pt",
+      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
+      "role": "Técnico de Enfermagem - CME",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-ptadotjc?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-enfermagem-ambulatorial-curitiba-pr-pagina-de-carreira-vmfd2x72",
       "name": "Página de Carreira",
       "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
