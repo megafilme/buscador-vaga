@@ -287,12 +287,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12729321",
+      "id": "gupy-12916387",
       "name": "Carreiras Pilar Hospital",
       "role": "Auxiliar de Farmácia / Pilar Hospital",
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
-      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI3MjkzMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTYzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -518,12 +518,34 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - CIDADE INDUSTRIIAL | CURITIBA/PR",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-pr-a-tecnico-de-enfermagem-ii-pr-grupo-fleury-75s5jie6",
       "name": "Grupo Fleury",
       "role": "PR A+ - Tecnico de Enfermagem II - PR",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/pr-a-tecnico-de-enfermagem-ii-pr-grupo-fleury-75s5jie6?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-facial-clin-odontologia-avancada-fnra3k4v",
+      "name": "Facial Clin - Odontologia Avançada",
+      "role": "Recepcionista",
+      "area": "Pinhais, Paraná, Brazil",
+      "zone": "pinhais",
+      "source": "https://freehire.me/api/v1/go/recepcionista-facial-clin-odontologia-avancada-fnra3k4v?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -694,12 +716,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-i-hospital-pequeno-principe-5ra5rrlx",
-      "name": "Hospital Pequeno Príncipe",
-      "role": "Recepcionista I",
-      "area": "Curitiba, PR, Brasil",
+      "id": "api-recepcionista-hospitalar-raldi-gestao-em-recursos-humanos-hbytuzs7",
+      "name": "RALDI GESTAO EM RECURSOS HUMANOS",
+      "role": "Recepcionista Hospitalar",
+      "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-i-hospital-pequeno-principe-5ra5rrlx?src=web",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospitalar-raldi-gestao-em-recursos-humanos-hbytuzs7?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -969,6 +991,28 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hospital-uludgw5o?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12955876",
+      "name": "Carreiras Pilar Hospital",
+      "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NTU4NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7",
       "name": "HOSPITAL PEQUENO PRÍNCIPE",
       "role": "Técnico de Enfermagem - Setor Unidade de Internação",
@@ -1019,6 +1063,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-irmandade-da-santa-casa-de-misericordia-de-curitiba-hyc3735p?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-wl5rtiow",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Técnico de Enfermagem UTI / Pilar Hospital",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-wl5rtiow?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1167,34 +1222,23 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-escala-5x2-batel-curitiba-grupo-panvel-cuogveh5",
+      "id": "api-atendente-escala-5x2-curitiba-juveve-grupo-panvel-i3byaa4y",
       "name": "Grupo Panvel",
-      "role": "ATENDENTE | ESCALA 5X2 - BATEL - CURITIBA",
+      "role": "ATENDENTE - ESCALA 5X2 - CURITIBA - JUVEVE",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-batel-curitiba-grupo-panvel-cuogveh5?src=web",
+      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-curitiba-juveve-grupo-panvel-i3byaa4y?src=web",
       "wa": "",
       "email": "",
       "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-escala-5x2-jardim-das-americas-curitiba-grupo-panvel-ni4zxfil",
+      "id": "api-atendente-escala-5x2-jardim-das-americas-curitiba-grupo-panvel-fjt3qsg4",
       "name": "Grupo Panvel",
-      "role": "ATENDENTE | ESCALA 5X2 - JARDIM DAS AMÉRICAS - CURITIBA",
+      "role": "ATENDENTE - ESCALA 5X2 - JARDIM DAS AMÉRICAS - CURITIBA",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-jardim-das-americas-curitiba-grupo-panvel-ni4zxfil?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-atendente-escala-5x2-mossungue-curitiba-grupo-panvel-rqv7mysf",
-      "name": "Grupo Panvel",
-      "role": "ATENDENTE | ESCALA 5X2 -MOSSUNGUÊ - CURITIBA",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-mossungue-curitiba-grupo-panvel-rqv7mysf?src=web",
+      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-jardim-das-americas-curitiba-grupo-panvel-fjt3qsg4?src=web",
       "wa": "",
       "email": "",
       "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

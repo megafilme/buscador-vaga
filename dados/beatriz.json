@@ -34,6 +34,17 @@
       "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-12964479",
+      "name": "APG GOV",
+      "role": "2027 - Professor de Apoio Educacional Especializado | São José dos Pinhais",
+      "area": "São José dos Pinhais, Paraná",
+      "zone": "sjp",
+      "source": "https://apg-gov.gupy.io/job/eyJqb2JJZCI6MTI5NjQ0NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-12948335",
       "name": "Elite",
       "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite São José dos Pinhais – Afonso Pena | PR",
@@ -139,17 +150,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/inspetor-a-de-alunos-sefe-sistema-educacional-familia-e-escola-ltda-4tx5a77x?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-inspetor-de-alunos-curitiba-tingui-colegio-nota-10-hd6jevou",
-      "name": "Colégio Nota 10",
-      "role": "Inspetor de Alunos - Curitiba (Tingui)",
-      "area": "Curitiba - PR, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/inspetor-de-alunos-curitiba-tingui-colegio-nota-10-hd6jevou?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -298,6 +298,28 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-",
+      "name": "Instituto Transforma Edu",
+      "role": "2027 - Professor de Apoio Educacional Especializado | Curitiba",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-edu-s7coaufz?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12964453",
+      "name": "APG GOV",
+      "role": "2027 - Professor de Apoio Educacional Especializado | Curitiba",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://apg-gov.gupy.io/job/eyJqb2JJZCI6MTI5NjQ0NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-auxiliar-de-sala-hospital-costantini-yw3kn4wv",
       "name": "Hospital Costantini",
       "role": "Auxiliar de sala",
@@ -384,6 +406,17 @@
       "wa": "",
       "email": "",
       "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg",
+      "name": "GRUPO EDUCAVIX",
+      "role": "Recepcionista Comercial Escola de Música",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-assistente-administrativo-maple-bear-escolas-nq2hrbkn",
@@ -502,6 +535,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-gac-portao-servopa-mcnnmhzc?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-servopa-matriz-servopa-gyr6mp4w",
+      "name": "SERVOPA",
+      "role": "Recepcionista - Servopa Matriz",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-servopa-matriz-servopa-gyr6mp4w?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
