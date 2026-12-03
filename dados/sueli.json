@@ -298,6 +298,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-auxiliar-de-laboratorio-farmacia-de-manipulacao-rhf-talentos-i4hrudpa",
+      "name": "Rhf talentos",
+      "role": "Auxiliar de Laboratório Farmácia de Manipulação",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-laboratorio-farmacia-de-manipulacao-rhf-talentos-i4hrudpa?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-auxiliar-de-laboratorio-farmacia-de-manipulacao-rhf-talentos-matriz-sfpbj5kw",
       "name": "RHF Talentos Matriz",
       "role": "Auxiliar de Laboratório Farmácia de Manipulação",
@@ -727,6 +738,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-hospitalar-isabel-raldi-gestao-em-recursos-humanos-crj5aqml",
+      "name": "ISABEL RALDI GESTAO EM RECURSOS HUMANOS",
+      "role": "Recepcionista Hospitalar",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospitalar-isabel-raldi-gestao-em-recursos-humanos-crj5aqml?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-para-clinica-medica-em-curitiba-pr-fg-business-otd3hpbr",
       "name": "FG BUSINESS",
       "role": "Recepcionista para Clínica Médica em Curitiba/PR",
@@ -760,6 +782,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-hospital-costantini-2dubt7wi",
+      "name": "Hospital Costantini",
+      "role": "Técnico de Enfermagem",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-costantini-2dubt7wi?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-hospital-das-nacoes-qmrtwrfe",
       "name": "HOSPITAL DAS NAÇÕES",
       "role": "Técnico de Enfermagem",
@@ -788,17 +821,6 @@
       "area": "Curitiba - PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-medilar-emergencias-medicas-campinas-5lslwuch?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-hospital-costantini-4vhextbj",
-      "name": "Hospital Costantini",
-      "role": "Técnico de Enfermagem",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-costantini-4vhextbj?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -969,17 +991,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-hospitalar-curitiba-pr-pagina-de-carreira-fts3m3y7",
-      "name": "Página de Carreira",
-      "role": "TECNICO DE ENFERMAGEM HOSPITALAR | CURITIBA (PR)",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospitalar-curitiba-pr-pagina-de-carreira-fts3m3y7?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-pronto-atendimento-irmandade-da-santa-casa-de-misericordia",
       "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
       "role": "Técnico de Enfermagem | Pronto atendimento",
@@ -1002,12 +1013,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12955876",
+      "id": "gupy-12954936",
       "name": "Carreiras Pilar Hospital",
       "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
-      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NTU4NzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NTQ5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -1222,23 +1233,12 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-escala-5x2-curitiba-juveve-grupo-panvel-i3byaa4y",
+      "id": "api-atendente-escala-5x2-mossungue-ecoville-curitiba-grupo-panvel-zt6k4eqe",
       "name": "Grupo Panvel",
-      "role": "ATENDENTE - ESCALA 5X2 - CURITIBA - JUVEVE",
+      "role": "ATENDENTE - ESCALA 5X2 - MOSSUNGUE (ECOVILLE) - CURITIBA",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-curitiba-juveve-grupo-panvel-i3byaa4y?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-atendente-escala-5x2-jardim-das-americas-curitiba-grupo-panvel-fjt3qsg4",
-      "name": "Grupo Panvel",
-      "role": "ATENDENTE - ESCALA 5X2 - JARDIM DAS AMÉRICAS - CURITIBA",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-jardim-das-americas-curitiba-grupo-panvel-fjt3qsg4?src=web",
+      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-mossungue-ecoville-curitiba-grupo-panvel-zt6k4eqe?src=web",
       "wa": "",
       "email": "",
       "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1294,17 +1294,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-foursales-goxizuct?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-the-foursales-company-2d5iak2h",
-      "name": "The Foursales Company",
-      "role": "Recepcionista",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-the-foursales-company-2d5iak2h?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

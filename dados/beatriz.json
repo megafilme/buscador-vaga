@@ -320,34 +320,12 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-sala-hospital-costantini-yw3kn4wv",
-      "name": "Hospital Costantini",
-      "role": "Auxiliar de sala",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-hospital-costantini-yw3kn4wv?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd",
       "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
       "role": "Auxiliar de Sala de Exame",
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rdjcrxno?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-auxiliar-de-sala-ferista-hospital-costantini-7vmvq2hy",
-      "name": "Hospital Costantini",
-      "role": "Auxiliar de Sala Ferista",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-ferista-hospital-costantini-7vmvq2hy?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -408,6 +386,17 @@
       "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k",
+      "name": "Grupo Jobz",
+      "role": "Recepcionista Comercial - Escola de Música",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg",
       "name": "GRUPO EDUCAVIX",
       "role": "Recepcionista Comercial Escola de Música",
@@ -430,12 +419,12 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-secretaria-executiva-sefe-sistema-educacional-familia-e-escola-ltda-fk4an3hx",
+      "id": "api-assistente-administrativo-i-sefe-sistema-educacional-familia-e-escola-ltda-3asez",
       "name": "SEFE - SISTEMA EDUCACIONAL FAMILIA E ESCOLA LTDA",
-      "role": "Secretária Executiva",
+      "role": "Assistente Administrativo I",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/secretaria-executiva-sefe-sistema-educacional-familia-e-escola-ltda-fk4an3hx?src=web",
+      "source": "https://freehire.me/api/v1/go/assistente-administrativo-i-sefe-sistema-educacional-familia-e-escola-ltda-3aseziev?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -527,17 +516,6 @@
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-gac-portao-servopa-mcnnmhzc",
-      "name": "SERVOPA",
-      "role": "Recepcionista - GAC - PORTÃO",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-gac-portao-servopa-mcnnmhzc?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-recepcionista-servopa-matriz-servopa-gyr6mp4w",
