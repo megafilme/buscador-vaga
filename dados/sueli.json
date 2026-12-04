@@ -177,6 +177,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-atendente-farmacia-de-manipulacao-1355-rhf-sao-paulo-morumbi-5pwcisng",
+      "name": "RHF São Paulo - Morumbi",
+      "role": "Atendente Farmácia de Manipulação #1355",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-sao-paulo-morumbi-5pwcisng?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-auxiliar-de-enfermagem-pr-pagina-de-carreira-nodsenc3",
       "name": "Página de Carreira",
       "role": "AUXILIAR DE ENFERMAGEM | PR",
@@ -271,17 +282,6 @@
       "area": "Pinhais, PR",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-hospitalar-hospital-angelina-caron-6wpnrodh?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-auxiliar-de-farmacia-pilar-hospital-carreiras-vera-cruz-hospital-ckdamg6j",
-      "name": "Carreiras Vera Cruz Hospital",
-      "role": "Auxiliar de Farmácia / Pilar Hospital",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-pilar-hospital-carreiras-vera-cruz-hospital-ckdamg6j?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -386,6 +386,94 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-12980744",
+      "name": "Hospital Universitário Cajuru",
+      "role": "Pessoa Auxiliar de Enfermagem Fluxista | HUC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI5ODA3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pessoa-tecnica-de-enfermagem-centro-cirurgico-hsmc-grupo-marista-ai7gbppj",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | Centro Cirúrgico | HSMC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-centro-cirurgico-hsmc-grupo-marista-ai7gbppj?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12983474",
+      "name": "Hospital São Marcelino Champagnat",
+      "role": "Pessoa Técnica de Enfermagem | Centro Cirúrgico | HSMC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5ODM0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12983627",
+      "name": "Hospital Universitário Cajuru",
+      "role": "Pessoa Técnica de Enfermagem | Centro Cirúrgico | HUC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI5ODM2MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pessoa-tecnica-de-enfermagem-cme-hsmc-grupo-marista-k5yqzgyb",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | CME | HSMC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-cme-hsmc-grupo-marista-k5yqzgyb?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12983108",
+      "name": "Hospital São Marcelino Champagnat",
+      "role": "Pessoa Técnica de Enfermagem | CME | HSMC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5ODMxMDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pessoa-tecnica-de-enfermagem-hemodinamica-hsmc-grupo-marista-mdpbiyrk",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | Hemodinâmica | HSMC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-hemodinamica-hsmc-grupo-marista-mdpbiyrk?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12983267",
+      "name": "Hospital São Marcelino Champagnat",
+      "role": "Pessoa Técnica de Enfermagem | Hemodinâmica | HSMC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5ODMyNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-pessoa-tecnica-de-enfermagem-hsmc-grupo-marista-xbugtscx",
       "name": "Grupo Marista",
       "role": "Pessoa Técnica de Enfermagem | HSMC",
@@ -441,6 +529,127 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-pessoa-tecnica-de-enfermagem-internacao-hsmc-grupo-marista-ubxwmpjf",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | Internação | HSMC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-internacao-hsmc-grupo-marista-ubxwmpjf?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12982937",
+      "name": "Hospital São Marcelino Champagnat",
+      "role": "Pessoa Técnica de Enfermagem | Internação | HSMC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5ODI5MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12982752",
+      "name": "Hospital Universitário Cajuru",
+      "role": "Pessoa Técnica de Enfermagem | Internação | HUC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI5ODI3NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pessoa-tecnica-de-enfermagem-vaga-afirmativa-para-pessoas-pretas-e-pardas-hsmc-g",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | Vaga afirmativa para Pessoas Pretas e Pardas | HSMC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-vaga-afirmativa-para-pessoas-pretas-e-pardas-hsmc-grupo-marista-uxrg3glm?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12981590",
+      "name": "Hospital São Marcelino Champagnat",
+      "role": "Pessoa Técnica de Enfermagem | Vaga afirmativa para Pessoas Pretas e Pardas | HSMC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5ODE1OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12981680",
+      "name": "Hospital Universitário Cajuru",
+      "role": "Pessoa Técnica de Enfermagem | Vaga afirmativa para Pessoas Pretas e Pardas | HUC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI5ODE2ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pessoa-tecnica-de-enfermagem-vaga-afirmativa-para-profissionais-50-hsmc-grupo-ma",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | Vaga afirmativa para profissionais 50+ | HSMC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-vaga-afirmativa-para-profissionais-50-hsmc-grupo-marista-zxjbywzt?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12980348",
+      "name": "Hospital São Marcelino Champagnat",
+      "role": "Pessoa Técnica de Enfermagem | Vaga afirmativa para profissionais 50+ | HSMC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5ODAzNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12980247",
+      "name": "Hospital Universitário Cajuru",
+      "role": "Pessoa Técnica de Enfermagem | Vaga afirmativa para profissionais 50+ | HUC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI5ODAyNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pessoa-tecnica-de-enfermagem-vaga-exclusiva-para-pessoas-com-deficiencia-e-reabi",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | Vaga exclusiva para pessoas com deficiência e reabilitados do INSS | HSMC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-vaga-exclusiva-para-pessoas-com-deficiencia-e-reabilitados-do-inss-hsmc-grupo-marista-fb574u3a?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12979963",
+      "name": "Hospital São Marcelino Champagnat",
+      "role": "Pessoa Técnica de Enfermagem | Vaga exclusiva para pessoas com deficiência e reabilitados do INSS | HSMC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-12766821",
       "name": "Hospital Universitário Cajuru",
       "role": "Pessoa Técnica de Enfermagem | Vaga exclusiva para pessoas com deficiência e reabilitados do INSS | HUC",
@@ -463,17 +672,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12707597",
-      "name": "Hospital São Marcelino Champagnat",
-      "role": "Pessoa Técnica de Enfermagem | Volante | HSMC",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI3MDc1OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-pp-atendente-de-farmacia-batel-curitiba-pr-clamed-lojas-e2eu2qnt",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - Batel | Curitiba/ PR",
@@ -491,17 +689,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-xfh3t5vw?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-pp-atendente-de-farmacia-campo-comprido-curitiba-pr-clamed-lojas-44u36xes",
-      "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia - Campo Comprido | Curitiba/PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-campo-comprido-curitiba-pr-clamed-lojas-44u36xes?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -562,12 +749,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-hospital-costantini-my4uyybu",
+      "id": "api-recepcionista-hospital-costantini-bic2qm67",
       "name": "Hospital Costantini",
       "role": "Recepcionista",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-my4uyybu?src=web",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-bic2qm67?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -837,23 +1024,34 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-35evx3tp",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Técnico de Enfermagem / CEDIP Bom Retiro",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-35evx3tp?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12970232",
+      "name": "Carreiras Pilar Hospital",
+      "role": "Técnico de Enfermagem / CEDIP Bom Retiro",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NzAyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d",
       "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
       "role": "Técnico de Enfermagem/Centro Cirúrgico",
       "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-de-curitiba-yjalghvy?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-tqedh7kp",
-      "name": "HOSPITAL PEQUENO PRÍNCIPE",
-      "role": "Técnico de Enfermagem - Centro Cirúrgico",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-tqedh7kp?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1013,17 +1211,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12954936",
-      "name": "Carreiras Pilar Hospital",
-      "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NTQ5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7",
       "name": "HOSPITAL PEQUENO PRÍNCIPE",
       "role": "Técnico de Enfermagem - Setor Unidade de Internação",
@@ -1074,17 +1261,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-irmandade-da-santa-casa-de-misericordia-de-curitiba-hyc3735p?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-wl5rtiow",
-      "name": "Carreiras Vera Cruz Hospital",
-      "role": "Técnico de Enfermagem UTI / Pilar Hospital",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-wl5rtiow?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1233,17 +1409,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-escala-5x2-mossungue-ecoville-curitiba-grupo-panvel-zt6k4eqe",
-      "name": "Grupo Panvel",
-      "role": "ATENDENTE - ESCALA 5X2 - MOSSUNGUE (ECOVILLE) - CURITIBA",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-mossungue-ecoville-curitiba-grupo-panvel-zt6k4eqe?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-atendente-escala-5x2-shopping-curitiba-curitiba-grupo-panvel-fggyow26",
       "name": "Grupo Panvel",
       "role": "ATENDENTE | ESCALA 5X2 - SHOPPING CURITIBA - CURITIBA",
@@ -1261,6 +1426,28 @@
       "area": "Pinhais, PR",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-ybtxdm2l?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-rh-curitiba-4bml6jyh",
+      "name": "RH CURITIBA",
+      "role": "RECEPCIONISTA",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-4bml6jyh?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-no-perfil-agencia-de-empregos-56zr74vl",
+      "name": "NO PERFIL - AGENCIA DE EMPREGOS",
+      "role": "RECEPCIONISTA",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-no-perfil-agencia-de-empregos-56zr74vl?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1288,12 +1475,12 @@
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-foursales-goxizuct",
-      "name": "Foursales",
-      "role": "Recepcionista",
-      "area": "Curitiba, PR",
+      "id": "api-recepcionista-curitiba-intera-me7qbhz5",
+      "name": "Intera",
+      "role": "Recepcionista – Curitiba",
+      "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-foursales-goxizuct?src=web",
+      "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-intera-me7qbhz5?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
