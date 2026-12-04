@@ -221,17 +221,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-farmacia-hospital-pequeno-principe-vqjqvwcx",
-      "name": "Hospital Pequeno Príncipe",
-      "role": "Auxiliar de Farmácia",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-hospital-pequeno-principe-vqjqvwcx?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-auxiliar-de-farmacia-hospital-das-nacoes-odexal3m",
       "name": "HOSPITAL DAS NAÇÕES",
       "role": "Auxiliar de Farmácia",
@@ -282,6 +271,17 @@
       "area": "Pinhais, PR",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-hospitalar-hospital-angelina-caron-6wpnrodh?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-auxiliar-de-farmacia-pilar-hospital-carreiras-vera-cruz-hospital-4l7ec5n2",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Auxiliar de Farmácia / Pilar Hospital",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-pilar-hospital-carreiras-vera-cruz-hospital-4l7ec5n2?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -848,17 +848,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12675389",
-      "name": "Carreiras Pilar Hospital",
-      "role": "Recepcionista / CEDIP Alto da XV",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI2NzUzODksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-clinica-de-alto-padrao-rpo-solutions-736wjcdy",
       "name": "RPO Solutions",
       "role": "Recepcionista | Clínica de Alto Padrão",
@@ -1266,6 +1255,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-qhzmgqgf",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Técnico de Enfermagem UTI / Pilar Hospital",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-qhzmgqgf?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-12890614",
       "name": "Pagina dedicada à cargos especializados em TEA e Medicina preventiva",
       "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
@@ -1409,23 +1409,12 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-escala-5x2-shopping-curitiba-curitiba-grupo-panvel-fggyow26",
-      "name": "Grupo Panvel",
-      "role": "ATENDENTE | ESCALA 5X2 - SHOPPING CURITIBA - CURITIBA",
-      "area": "Pinhais, PR, Brasil",
-      "zone": "pinhais",
-      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-shopping-curitiba-curitiba-grupo-panvel-fggyow26?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-agilidade-gestao-de-pessoas-e-solucoes-ybtxdm2l",
+      "id": "api-recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv",
       "name": "Agilidade gestão de pessoas e soluções",
       "role": "Recepcionista",
       "area": "Pinhais, PR",
       "zone": "pinhais",
-      "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-ybtxdm2l?src=web",
+      "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1481,6 +1470,17 @@
       "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-intera-me7qbhz5?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-curitiba-intera-talent-hacking-qf4sj5kl",
+      "name": "INTERA TALENT HACKING",
+      "role": "Recepcionista - Curitiba",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-intera-talent-hacking-qf4sj5kl?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
