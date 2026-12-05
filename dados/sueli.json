@@ -177,6 +177,28 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-atendente-farmacia-de-manipulacao-1355-rhf-talentos-matriz-gwrvvkcv",
+      "name": "RHF Talentos Matriz",
+      "role": "Atendente Farmácia de Manipulação #1355",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-talentos-matriz-gwrvvkcv?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-atendente-farmacia-de-manipulacao-1355-rhf-talentos-larissa-tulio-curitiba-pr-bb",
+      "name": "RHF Talentos Larissa Tulio - Curitiba/PR",
+      "role": "Atendente Farmácia de Manipulação #1355",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-talentos-larissa-tulio-curitiba-pr-bbol4etp?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-farmacia-de-manipulacao-1355-rhf-sao-paulo-morumbi-5pwcisng",
       "name": "RHF São Paulo - Morumbi",
       "role": "Atendente Farmácia de Manipulação #1355",
@@ -898,6 +920,28 @@
       "area": "Curitiba - PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-pr-dasa-6b55fb2s?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-de-clinica-realiza-agenciamento-de-mao-de-obra-e-gestao-de-estagio",
+      "name": "REALIZA AGENCIAMENTO DE MAO DE OBRA E GESTAO DE ESTAGIOS LTDA",
+      "role": "Recepcionista de Clínica",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-realiza-agenciamento-de-mao-de-obra-e-gestao-de-estagios-ltda-eucz7j6k?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-de-clinica-estagio-realiza-integracao-e-gestao-de-estagios-nnnmgib",
+      "name": "ESTAGIO REALIZA - INTEGRACAO E GESTAO DE ESTAGIOS",
+      "role": "Recepcionista de Clínica",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-estagio-realiza-integracao-e-gestao-de-estagios-nnnmgibp?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
