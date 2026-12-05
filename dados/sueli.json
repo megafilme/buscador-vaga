@@ -1233,17 +1233,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-uti-irmandade-da-santa-casa-de-misericordia-de-curitiba-hy",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Técnico de Enfermagem UTI",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-irmandade-da-santa-casa-de-misericordia-de-curitiba-hyc3735p?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-qhzmgqgf",
       "name": "Carreiras Vera Cruz Hospital",
       "role": "Técnico de Enfermagem UTI / Pilar Hospital",
