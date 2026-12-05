@@ -177,6 +177,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-atendente-farmacia-de-manipulacao-1355-rhf-talentos-3dforbxs",
+      "name": "Rhf talentos",
+      "role": "Atendente Farmácia de Manipulação #1355",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-talentos-3dforbxs?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-farmacia-de-manipulacao-1355-rhf-talentos-matriz-gwrvvkcv",
       "name": "RHF Talentos Matriz",
       "role": "Atendente Farmácia de Manipulação #1355",
@@ -1222,17 +1233,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp",
-      "name": "Carreiras Vera Cruz Hospital",
-      "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hospital-uludgw5o?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7",
       "name": "HOSPITAL PEQUENO PRÍNCIPE",
       "role": "Técnico de Enfermagem - Setor Unidade de Internação",
@@ -1272,17 +1272,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-hospital-inc-m6ngkctp?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-qhzmgqgf",
-      "name": "Carreiras Vera Cruz Hospital",
-      "role": "Técnico de Enfermagem UTI / Pilar Hospital",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-pilar-hospital-carreiras-vera-cruz-hospital-qhzmgqgf?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
