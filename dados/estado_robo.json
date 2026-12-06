@@ -869,23 +869,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-35evx3tp": {
-      "visto": "2026-12-06",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-35evx3tp",
-        "name": "Carreiras Vera Cruz Hospital",
-        "role": "Técnico de Enfermagem / CEDIP Bom Retiro",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-35evx3tp?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d": {
       "visto": "2026-12-06",
       "fonte": "freehire",
@@ -1374,23 +1357,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-hsmc-grupo-marista-xbugtscx?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-pessoa-tecnica-de-enfermagem-volante-hsmc-grupo-marista-x4vtbzus": {
-      "visto": "2026-12-06",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "api-pessoa-tecnica-de-enfermagem-volante-hsmc-grupo-marista-x4vtbzus",
-        "name": "Grupo Marista",
-        "role": "Pessoa Técnica de Enfermagem | Volante | HSMC",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-volante-hsmc-grupo-marista-x4vtbzus?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -2295,23 +2261,6 @@
         "wa": "",
         "email": "",
         "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-cedip-alto-da-xv-carreiras-vera-cruz-hospital-rw3pvwj2": {
-      "visto": "2026-12-06",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-cedip-alto-da-xv-carreiras-vera-cruz-hospital-rw3pvwj2",
-        "name": "Carreiras Vera Cruz Hospital",
-        "role": "Recepcionista / CEDIP Alto da XV",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-cedip-alto-da-xv-carreiras-vera-cruz-hospital-rw3pvwj2?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-estagio-em-farmacia-departamento-tecnico-1-grifols-6ubc6tjd": {
