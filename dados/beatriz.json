@@ -111,34 +111,12 @@
       "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12684591",
-      "name": "Colégio Everest Internacional Curitiba",
-      "role": "Auxiliar de professor - Banco de talentos",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://colegioeverestcuritiba.gupy.io/job/eyJqb2JJZCI6MTI2ODQ1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-curitiba-novo-mundo-pr-co",
       "name": "Colégio Nota 10",
       "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite Curitiba Novo Mundo | PR",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/elite-2027-estagiario-auxiliar-de-turma-mediador-elite-curitiba-novo-mundo-pr-colegio-nota-10-7gkwsgij?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-estagiario-a-de-educacao-infantil-curitiba-arqhuman-2heznvnn",
-      "name": "Arqhuman",
-      "role": "Estagiário(a) de Educação Infantil - Curitiba",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/estagiario-a-de-educacao-infantil-curitiba-arqhuman-2heznvnn?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -164,28 +142,6 @@
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-professor-a-regente-educacao-infantil-banco-de-talentos-grupo-positivo-7kk5nd2c",
-      "name": "Grupo Positivo",
-      "role": "PROFESSOR (A) REGENTE EDUCAÇÃO INFANTIL - BANCO DE TALENTOS",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/professor-a-regente-educacao-infantil-banco-de-talentos-grupo-positivo-7kk5nd2c?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12684017",
-      "name": "Colégio Positivo",
-      "role": "PROFESSOR (A) REGENTE EDUCAÇÃO INFANTIL - BANCO DE TALENTOS",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://colegiopositivo.gupy.io/job/eyJqb2JJZCI6MTI2ODQwMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-professor-ensino-infantil-bilingue-rp-20115-manpower-staffing-matriz-kncibja3",
@@ -507,12 +463,12 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-servopa-matriz-servopa-gyr6mp4w",
-      "name": "SERVOPA",
-      "role": "Recepcionista - Servopa Matriz",
-      "area": "Curitiba, PR, Brasil",
+      "id": "api-auxiliar-administrativo-comercial-rhf-talentos-matriz-mordryyz",
+      "name": "RHF Talentos Matriz",
+      "role": "Auxiliar Administrativo Comercial",
+      "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-servopa-matriz-servopa-gyr6mp4w?src=web",
+      "source": "https://freehire.me/api/v1/go/auxiliar-administrativo-comercial-rhf-talentos-matriz-mordryyz?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
