@@ -419,6 +419,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-pessoa-auxiliar-de-enfermagem-fluxista-huc-grupo-marista-yzzn5thd",
+      "name": "Grupo Marista",
+      "role": "Pessoa Auxiliar de Enfermagem Fluxista | HUC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-auxiliar-de-enfermagem-fluxista-huc-grupo-marista-yzzn5thd?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-12980744",
       "name": "Hospital Universitário Cajuru",
       "role": "Pessoa Auxiliar de Enfermagem Fluxista | HUC",
