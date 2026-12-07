@@ -892,6 +892,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw",
+      "name": "MANOELLA DALLEDONNE",
+      "role": "Recepcionista Clínica Radioterapia - Mercês",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-comercial-clinica-de-cirurgia-estetica-glasses-santana-costa-dgm5h",
       "name": "GLASSES SANTANA COSTA",
       "role": "Recepcionista /Comercial - Clinica de Cirurgia Estética",
@@ -1052,6 +1063,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-grupo-positivo-buedta57?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-a-de-enfermagem-banco-de-talentos-hospital-inc-hospital-inc-ndp6um6q",
+      "name": "Hospital INC",
+      "role": "Técnico(a) de Enfermagem (Banco de Talentos) – Hospital INC",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-banco-de-talentos-hospital-inc-hospital-inc-ndp6um6q?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1396,6 +1418,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq",
+      "name": "Grupo Panvel",
+      "role": "ATENDENTE - ESCALA 5X2 - BIGORRILHO - CURITIBA",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv",

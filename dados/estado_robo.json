@@ -1090,6 +1090,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-tecnico-a-de-enfermagem-banco-de-talentos-hospital-inc-hospital-inc-ndp6um6q": {
+      "visto": "2026-12-07",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-a-de-enfermagem-banco-de-talentos-hospital-inc-hospital-inc-ndp6um6q",
+        "name": "Hospital INC",
+        "role": "Técnico(a) de Enfermagem (Banco de Talentos) – Hospital INC",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-banco-de-talentos-hospital-inc-hospital-inc-ndp6um6q?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-tecnico-a-de-enfermagem-grupo-positivo-buedta57": {
       "visto": "2026-12-07",
       "fonte": "freehire",
@@ -1850,6 +1867,40 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-centro-civico-curitiba-pr-clamed-lojas-lbyg6pvp?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq": {
+      "visto": "2026-12-07",
+      "fonte": "freehire",
+      "score": 45,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq",
+        "name": "Grupo Panvel",
+        "role": "ATENDENTE - ESCALA 5X2 - BIGORRILHO - CURITIBA",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw": {
+      "visto": "2026-12-07",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw",
+        "name": "MANOELLA DALLEDONNE",
+        "role": "Recepcionista Clínica Radioterapia - Mercês",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
