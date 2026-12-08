@@ -1872,23 +1872,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq": {
-      "visto": "2026-12-08",
-      "fonte": "freehire",
-      "score": 45,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq",
-        "name": "Grupo Panvel",
-        "role": "ATENDENTE - ESCALA 5X2 - BIGORRILHO - CURITIBA",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/atendente-escala-5x2-bigorrilho-curitiba-grupo-panvel-d7edtqlq?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw": {
       "visto": "2026-12-08",
       "fonte": "freehire",
@@ -2399,6 +2382,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "gupy-12915377": {
+      "visto": "2026-12-08",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "gupy-12915377",
+        "name": "Carreiras Pilar Hospital",
+        "role": "Técnico de Enfermagem CME / Pilar Hospital",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTUzNzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
     "gupy-12983627": {
       "visto": "2026-12-08",
       "fonte": "gupy",
@@ -2581,23 +2581,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12915394": {
-      "visto": "2026-12-08",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12915394",
-        "name": "Carreiras Pilar Hospital",
-        "role": "Técnico de Enfermagem CME / Pilar Hospital",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTUzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -3023,6 +3006,23 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTYzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13007047": {
+      "visto": "2026-12-08",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "gupy-13007047",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - VILA HAUER | CURITIBA/PR",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwMDcwNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
