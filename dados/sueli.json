@@ -133,12 +133,12 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12862985",
+      "id": "gupy-13008892",
       "name": "Farmácias Pague Menos",
-      "role": "Atendente de Farmácia | Curitiba/PR",
+      "role": "Atendente de Farmácia - Curitiba/PR",
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
-      "source": "https://farmaciaspmenos.gupy.io/job/eyJqb2JJZCI6MTI4NjI5ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://farmaciaspmenos.gupy.io/job/eyJqb2JJZCI6MTMwMDg4OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -392,6 +392,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/balconista-de-farmacia-bacacheri-comercio-de-medicamentos-maeoka-ltda-e5r3yzls?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-balconista-de-farmacia-batel-curitiba-grupo-dpsp-kkvucikj",
+      "name": "Grupo DPSP",
+      "role": "Balconista de Farmácia - BATEL / CURITIBA",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/balconista-de-farmacia-batel-curitiba-grupo-dpsp-kkvucikj?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -749,6 +760,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-13011048",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia | CIC - CURITIBA/PR",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwMTEwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - CIDADE INDUSTRIIAL | CURITIBA/PR",
@@ -947,6 +969,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-curitiba-leve-saude-ogakhpwu",
+      "name": "Leve Saúde",
+      "role": "RECEPCIONISTA - CURITIBA",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-leve-saude-ogakhpwu?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-curitiba-pr-dasa-6b55fb2s",
       "name": "Dasa",
       "role": "Recepcionista | Curitiba-PR",
@@ -975,6 +1008,39 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-estagio-realiza-integracao-e-gestao-de-estagios-nnnmgibp?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-de-clinica-medica-curitiba-merces-pr-rhbrasil-qt4fc5gf",
+      "name": "RHBrasil",
+      "role": "Recepcionista de Clínica Médica- Curitiba -Mercês PR",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-medica-curitiba-merces-pr-rhbrasil-qt4fc5gf?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-de-clinica-medica-curitiba-pr-alto-da-rua-xv-rhbrasil-y5mbcpsp",
+      "name": "RHBrasil",
+      "role": "Recepcionista de Clínica Médica- Curitiba - PR- Alto da Rua XV",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-medica-curitiba-pr-alto-da-rua-xv-rhbrasil-y5mbcpsp?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-hospitalar-4xkvaq2v",
+      "name": "-",
+      "role": "Recepcionista Hospitalar",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospitalar-4xkvaq2v?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1222,17 +1288,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-hemodinamica-hospital-inc-ll5qq5ad",
-      "name": "Hospital INC",
-      "role": "Técnico de Enfermagem - Hemodinâmica",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hemodinamica-hospital-inc-ll5qq5ad?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-home-care-medilar-emergencias-medicas-campinas-ssaekkb6",
       "name": "Medilar Emergências Médicas Campinas",
       "role": "Técnico de Enfermagem - Home Care",
@@ -1286,17 +1341,6 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-uti-hospital-inc-m6ngkctp",
-      "name": "Hospital INC",
-      "role": "Técnico de Enfermagem - UTI",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-uti-hospital-inc-m6ngkctp?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "gupy-12890614",
