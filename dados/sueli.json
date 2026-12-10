@@ -144,6 +144,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-ltda-mcyvbwjd",
+      "name": "RHF TALENTOS LTDA",
+      "role": "Atendente de Farmácia de Manipulação",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-ltda-mcyvbwjd?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-de-farmacia-de-manipulacao-botica-alternativa-homeopatia-5yqbmrk3",
       "name": "BOTICA ALTERNATIVA HOMEOPATIA",
       "role": "Atendente de Farmácia de Manipulação",
@@ -760,15 +771,26 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-13011048",
+      "id": "gupy-13006952",
       "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia | CIC - CURITIBA/PR",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwMTEwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "role": "(PP) Atendente de Farmácia - CENTRO | PINHAIS/PR",
+      "area": "Pinhais, Paraná",
+      "zone": "pinhais",
+      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwMDY5NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia | CIC - CURITIBA/PR",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy",
@@ -936,6 +958,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-clinica-de-alto-padrao-rposolutions-3ymyuetz",
+      "name": "rposolutions",
+      "role": "Recepcionista | Clínica de Alto Padrão",
+      "area": "Curitiba, PR, BR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-de-alto-padrao-rposolutions-3ymyuetz?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw",
       "name": "MANOELLA DALLEDONNE",
       "role": "Recepcionista Clínica Radioterapia - Mercês",
@@ -1074,6 +1107,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-para-clinica-medica-em-curitiba-pr-fg-business-otd3hpbr?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnica-de-enfermagem-hospital-plastica-pbc7sywv",
+      "name": "HOSPITAL PLASTICA",
+      "role": "tecnica de enfermagem",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnica-de-enfermagem-hospital-plastica-pbc7sywv?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1266,17 +1310,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-do-trabalho-i-construtora-elevacao-62swcd2o",
-      "name": "Construtora Elevação",
-      "role": "Técnico de Enfermagem do Trabalho I",
-      "area": "Curitiba, PR, BR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-do-trabalho-i-construtora-elevacao-62swcd2o?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-hemodinamica-hospital-das-nacoes-vghdagwo",
       "name": "HOSPITAL DAS NAÇÕES",
       "role": "Técnico de Enfermagem Hemodinâmica",
@@ -1294,6 +1327,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-home-care-medilar-emergencias-medicas-campinas-ssaekkb6?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-home-care-curitiba-r-hm-cooperativa-de-profissionais-auton",
+      "name": "HM COOPERATIVA DE PROFISSIONAIS AUTONOMOS DA AREA DA SAUDE",
+      "role": "TÉCNICO DE ENFERMAGEM HOME CARE - CURITIBA R",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-home-care-curitiba-r-hm-cooperativa-de-profissionais-autonomos-da-area-da-saude-mjagzf3k?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1481,6 +1525,17 @@
       "area": "Pinhais, PR",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-confidencial-c7o6ehfq",
+      "name": "Confidencial",
+      "role": "Recepcionista",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-confidencial-c7o6ehfq?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
