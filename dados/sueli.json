@@ -155,6 +155,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3",
+      "name": "RHF Talentos Matriz",
+      "role": "Atendente de Farmácia de Manipulação",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-curitiba-michelle-moreira-gxzc",
       "name": "RHF Talentos Curitiba/Michelle Moreira",
       "role": "Atendente de Farmácia de Manipulação",
@@ -395,6 +406,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-balconista-de-farmacia-farmacia-farmatotal-ncs7kf6r",
+      "name": "FARMACIA FARMATOTAL",
+      "role": "Balconista de Farmácia",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/balconista-de-farmacia-farmacia-farmatotal-ncs7kf6r?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-balconista-de-farmacia-callfarma-b3rtvkwm",
@@ -744,17 +766,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-xfh3t5vw?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-pp-atendente-de-farmacia-centro-civico-curitiba-pr-clamed-lojas-lbyg6pvp",
-      "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia - Centro Cívico | Curitiba/PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-centro-civico-curitiba-pr-clamed-lojas-lbyg6pvp?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1635,6 +1646,17 @@
       "area": "Pinhais, Paraná, Brazil",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-jr-pl-cajuru-curitiba-novare-rh-saqeljac",
+      "name": "NOVARE RH",
+      "role": "Recepcionista JR/PL | Cajuru, Curitiba",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-jr-pl-cajuru-curitiba-novare-rh-saqeljac?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
