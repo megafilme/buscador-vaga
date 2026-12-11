@@ -133,6 +133,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-13018333",
+      "name": "confidencial1826 (Gupy)",
+      "role": "Atendente de Farmácia - CURITIBA/PR",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://confidencial1826.gupy.io/job/eyJqb2JJZCI6MTMwMTgzMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-13008892",
       "name": "Farmácias Pague Menos",
       "role": "Atendente de Farmácia - Curitiba/PR",
@@ -142,6 +153,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-curitiba-michelle-moreira-gxzc",
+      "name": "RHF Talentos Curitiba/Michelle Moreira",
+      "role": "Atendente de Farmácia de Manipulação",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-curitiba-michelle-moreira-gxzckb34?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-ltda-mcyvbwjd",
@@ -362,17 +384,6 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12895244",
-      "name": "hapvidandi (Gupy)",
-      "role": "AUXILIAR ENFERMAGEM CLINICA MEDICA I CURITIBA (PR)",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4OTUyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
       "id": "gupy-12858702",
@@ -727,17 +738,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-pp-atendente-de-farmacia-batel-curitiba-pr-clamed-lojas-e2eu2qnt",
-      "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia - Batel | Curitiba/ PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-batel-curitiba-pr-clamed-lojas-e2eu2qnt?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-xfh3t5vw",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - BOQUEIRÃO | CURITIBA/PR",
@@ -804,6 +804,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-pp-atendente-de-farmacia-portao-curitiba-parana-clamed-lojas-npmawhla",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - PORTAO | CURITIBA/PARANA",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-portao-curitiba-parana-clamed-lojas-npmawhla?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - VILA HAUER | CURITIBA/PR",
@@ -848,12 +859,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-hospital-costantini-bic2qm67",
+      "id": "api-recepcionista-hospital-costantini-my4uyybu",
       "name": "Hospital Costantini",
       "role": "Recepcionista",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-bic2qm67?src=web",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-my4uyybu?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1068,6 +1079,28 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-de-clinica-medica-curitiba-pr-parana-rhbrasil-uo3ivtzl",
+      "name": "RHBrasil",
+      "role": "Recepcionista de Clínica Médica- Curitiba - PR, Paraná",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-medica-curitiba-pr-parana-rhbrasil-uo3ivtzl?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-de-clinica-medica-parana-rhbrasil-5rwa6omr",
+      "name": "RHBrasil",
+      "role": "Recepcionista de Clínica Médica - Parana",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-medica-parana-rhbrasil-5rwa6omr?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-hospitalar-4xkvaq2v",
       "name": "-",
       "role": "Recepcionista Hospitalar",
@@ -1184,6 +1217,17 @@
       "area": "Curitiba - PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-medilar-emergencias-medicas-campinas-5lslwuch?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq",
+      "name": "MED4U PARTICIPACOES SOCIETARIAS S/A",
+      "role": "Técnico(a) de Enfermagem",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1387,28 +1431,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12890614",
-      "name": "Pagina dedicada à cargos especializados em TEA e Medicina preventiva",
-      "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hapvidanditea.gupy.io/job/eyJqb2JJZCI6MTI4OTA2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12888257",
-      "name": "hapvidandi (Gupy)",
-      "role": "TECNICO ENFERMAGEM CENTRO CIRURGICO I CURITIBA (PR)",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4ODgyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "gupy-12786263",
       "name": "DaVita Tratamento Renal - Serviços Assistenciais aos Pacientes",
       "role": "Técnico Enfermagem Crônico",
@@ -1437,17 +1459,6 @@
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
       "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTg2MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12887866",
-      "name": "hapvidandi (Gupy)",
-      "role": "TECNICO ENFERMAGEM HOSPITALAR I CURITIBA (PR)",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4ODc4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -1508,34 +1519,12 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12895474",
-      "name": "hapvidandi (Gupy)",
-      "role": "TECNICO ENFERMAGEM UTI NEONATAL I CURITIBA (PR)",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4OTU0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv",
       "name": "Agilidade gestão de pessoas e soluções",
       "role": "Recepcionista",
       "area": "Pinhais, PR",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-confidencial-c7o6ehfq",
-      "name": "Confidencial",
-      "role": "Recepcionista",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-confidencial-c7o6ehfq?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1635,6 +1624,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-pr-portao-orthodontic-brasil-ebwb6qbb?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh",
+      "name": "Novare RH",
+      "role": "Recepcionista JR/PL | Cajuru, Curitiba",
+      "area": "Pinhais, Paraná, Brazil",
+      "zone": "pinhais",
+      "source": "https://freehire.me/api/v1/go/recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

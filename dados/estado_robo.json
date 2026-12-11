@@ -170,6 +170,23 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-secretario-a-adjunto-grupo-positivo-hnyayfsu": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 20,
+      "categoria": "Escola — recepção/administrativo",
+      "vaga": {
+        "id": "api-secretario-a-adjunto-grupo-positivo-hnyayfsu",
+        "name": "Grupo Positivo",
+        "role": "SECRETÁRIO(A) ADJUNTO",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/secretario-a-adjunto-grupo-positivo-hnyayfsu?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-auxiliar-de-escritorio-ast-consult-6gje3v7j": {
       "visto": "2026-12-10",
       "fonte": "freehire",
@@ -250,23 +267,6 @@
         "area": "Curitiba, PR",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rdjcrxno?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-professor-ensino-infantil-bilingue-rp-20115-manpower-staffing-matriz-kncibja3": {
-      "visto": "2026-12-10",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "api-professor-ensino-infantil-bilingue-rp-20115-manpower-staffing-matriz-kncibja3",
-        "name": "MANPOWER STAFFING. (Matriz)",
-        "role": "Professor Ensino Infantil (Bilíngue) - RP 20115",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/professor-ensino-infantil-bilingue-rp-20115-manpower-staffing-matriz-kncibja3?src=web",
         "wa": "",
         "email": "",
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -629,57 +629,6 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
-    "gupy-12920760": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "gupy-12920760",
-        "name": "Vem Pra Vivo",
-        "role": "Atendente Relacionamento B2B | Presencial | Curitiba",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://atendimentovivo.gupy.io/job/eyJqb2JJZCI6MTI5MjA3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12895474": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem pediátrica/neonatal",
-      "vaga": {
-        "id": "gupy-12895474",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM UTI NEONATAL I CURITIBA (PR)",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4OTU0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12890614": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 35,
-      "categoria": "Enfermagem pediátrica/neonatal",
-      "vaga": {
-        "id": "gupy-12890614",
-        "name": "Pagina dedicada à cargos especializados em TEA e Medicina preventiva",
-        "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidanditea.gupy.io/job/eyJqb2JJZCI6MTI4OTA2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
     "gupy-12858133": {
       "visto": "2026-12-10",
       "fonte": "gupy",
@@ -767,6 +716,23 @@
     }
   },
   "sueli": {
+    "api-recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 40,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh",
+        "name": "Novare RH",
+        "role": "Recepcionista JR/PL | Cajuru, Curitiba",
+        "area": "Pinhais, Paraná, Brazil",
+        "zone": "pinhais",
+        "source": "https://freehire.me/api/v1/go/recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv": {
       "visto": "2026-12-10",
       "fonte": "freehire",
@@ -1085,6 +1051,23 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7mjil?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq",
+        "name": "MED4U PARTICIPACOES SOCIETARIAS S/A",
+        "role": "Técnico(a) de Enfermagem",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1600,6 +1583,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-curitiba-michelle-moreira-gxzc": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-curitiba-michelle-moreira-gxzc",
+        "name": "RHF Talentos Curitiba/Michelle Moreira",
+        "role": "Atendente de Farmácia de Manipulação",
+        "area": "Curitiba - PR, Paraná",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-curitiba-michelle-moreira-gxzckb34?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-ltda-mcyvbwjd": {
       "visto": "2026-12-10",
       "fonte": "freehire",
@@ -1821,6 +1821,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-pp-atendente-de-farmacia-portao-curitiba-parana-clamed-lojas-npmawhla": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-pp-atendente-de-farmacia-portao-curitiba-parana-clamed-lojas-npmawhla",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - PORTAO | CURITIBA/PARANA",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-portao-curitiba-parana-clamed-lojas-npmawhla?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah": {
       "visto": "2026-12-10",
       "fonte": "freehire",
@@ -1867,23 +1884,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-pp-atendente-de-farmacia-batel-curitiba-pr-clamed-lojas-e2eu2qnt": {
-      "visto": "2026-12-10",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-pp-atendente-de-farmacia-batel-curitiba-pr-clamed-lojas-e2eu2qnt",
-        "name": "CLAMED Lojas",
-        "role": "(PP) Atendente de Farmácia - Batel | Curitiba/ PR",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-batel-curitiba-pr-clamed-lojas-e2eu2qnt?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1952,6 +1952,40 @@
         "area": "Curitiba, PR",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-recepcionista-de-clinica-medica-parana-rhbrasil-5rwa6omr": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-de-clinica-medica-parana-rhbrasil-5rwa6omr",
+        "name": "RHBrasil",
+        "role": "Recepcionista de Clínica Médica - Parana",
+        "area": "Curitiba - PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-medica-parana-rhbrasil-5rwa6omr?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-recepcionista-de-clinica-medica-curitiba-pr-parana-rhbrasil-uo3ivtzl": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-de-clinica-medica-curitiba-pr-parana-rhbrasil-uo3ivtzl",
+        "name": "RHBrasil",
+        "role": "Recepcionista de Clínica Médica- Curitiba - PR, Paraná",
+        "area": "Curitiba - PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-medica-curitiba-pr-parana-rhbrasil-uo3ivtzl?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -2144,23 +2178,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-recepcionista-confidencial-c7o6ehfq": {
-      "visto": "2026-12-10",
-      "fonte": "freehire",
-      "score": 40,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-confidencial-c7o6ehfq",
-        "name": "Confidencial",
-        "role": "Recepcionista",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-confidencial-c7o6ehfq?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-recepcionista-clinica-medica-3yw7jtbu": {
       "visto": "2026-12-10",
       "fonte": "freehire",
@@ -2173,23 +2190,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-3yw7jtbu?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-hospital-costantini-bic2qm67": {
-      "visto": "2026-12-10",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-hospital-costantini-bic2qm67",
-        "name": "Hospital Costantini",
-        "role": "Recepcionista",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-bic2qm67?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -2227,6 +2227,23 @@
         "wa": "",
         "email": "",
         "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-recepcionista-hospital-costantini-my4uyybu": {
+      "visto": "2026-12-10",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-hospital-costantini-my4uyybu",
+        "name": "Hospital Costantini",
+        "role": "Recepcionista",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-hospital-costantini-my4uyybu?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-recepcionista-clinica-de-cirurgia-plastica-al65r6cr": {
@@ -2875,74 +2892,6 @@
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
-    "gupy-12895474": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12895474",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM UTI NEONATAL I CURITIBA (PR)",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4OTU0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12890614": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12890614",
-        "name": "Pagina dedicada à cargos especializados em TEA e Medicina preventiva",
-        "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidanditea.gupy.io/job/eyJqb2JJZCI6MTI4OTA2MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12888257": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12888257",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM CENTRO CIRURGICO I CURITIBA (PR)",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4ODgyNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12887866": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12887866",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM HOSPITALAR I CURITIBA (PR)",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4ODc4NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
     "gupy-12858628": {
       "visto": "2026-12-10",
       "fonte": "gupy",
@@ -3147,23 +3096,6 @@
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
-    "gupy-12895244": {
-      "visto": "2026-12-10",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12895244",
-        "name": "hapvidandi (Gupy)",
-        "role": "AUXILIAR ENFERMAGEM CLINICA MEDICA I CURITIBA (PR)",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4OTUyNDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
     "gupy-12858702": {
       "visto": "2026-12-10",
       "fonte": "gupy",
@@ -3210,6 +3142,23 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTYzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13018333": {
+      "visto": "2026-12-10",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "gupy-13018333",
+        "name": "confidencial1826 (Gupy)",
+        "role": "Atendente de Farmácia - CURITIBA/PR",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://confidencial1826.gupy.io/job/eyJqb2JJZCI6MTMwMTgzMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
