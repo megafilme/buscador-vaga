@@ -56,6 +56,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-2410-tecnico-de-enfermagem-atencao-domiciliar-a-priori-excelencia-em-recursos-hu",
+      "name": "A PRIORI EXCELÊNCIA EM RECURSOS HUMANOS",
+      "role": "2410 TÉCNICO DE ENFERMAGEM - ATENÇÃO DOMICILIAR",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/2410-tecnico-de-enfermagem-atencao-domiciliar-a-priori-excelencia-em-recursos-humanos-uhlqevdr?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-de-farmacia-118880-manpower-baw3dpkp",
       "name": "Manpower",
       "role": "Atendente de Farmácia-118880",
@@ -84,17 +95,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-120172-manpower-j3widojp?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-atendente-de-farmacia-agua-verde-curitiba-pr-farmacias-pague-menos-utxne7kr",
-      "name": "Farmácias Pague Menos",
-      "role": "Atendente de Farmácia | Água Verde - Curitiba/PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-agua-verde-curitiba-pr-farmacias-pague-menos-utxne7kr?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -153,6 +153,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru",
+      "name": "Rhf talentos",
+      "role": "Atendente de Farmácia de Manipulação",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3",
@@ -760,12 +771,12 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-xfh3t5vw",
+      "id": "api-pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-fundx2g6",
       "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia - BOQUEIRÃO | CURITIBA/PR",
+      "role": "(PP) Atendente de Farmácia - BOQUEIRÃO| CURITIBA/PR",
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-xfh3t5vw?src=web",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-fundx2g6?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -777,6 +788,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-centro-curitiba-pr-exclusivo-para-pessoas-com-deficiencia-clamed-lojas-ywvhwebv?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pp-atendente-de-farmacia-centro-pinhais-pr-clamed-lojas-nii5arbv",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - CENTRO| PINHAIS/PR",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-centro-pinhais-pr-clamed-lojas-nii5arbv?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1360,6 +1382,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-do-trabalho-rh-genoma-ltda-54e4ilmt?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-eletroencefalograma-vaga-temporaria-hospital-pequeno-princ",
+      "name": "HOSPITAL PEQUENO PRÍNCIPE",
+      "role": "Técnico de Enfermagem - Eletroencefalograma - Vaga Temporária",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-eletroencefalograma-vaga-temporaria-hospital-pequeno-principe-iw5r5bez?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

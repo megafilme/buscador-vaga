@@ -122,28 +122,6 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-inspetor-a-de-alunos-sefe-sistema-educacional-familia-e-escola-ltda-4tx5a77x",
-      "name": "SEFE - SISTEMA EDUCACIONAL FAMILIA E ESCOLA LTDA",
-      "role": "Inspetor(a) de Alunos",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/inspetor-a-de-alunos-sefe-sistema-educacional-familia-e-escola-ltda-4tx5a77x?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-professor-a-auxiliar-de-educacao-infantil-arqhuman-srkorq5j",
-      "name": "Arqhuman",
-      "role": "Professor(a) Auxiliar de Educação Infantil",
-      "area": "Curitiba - PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/professor-a-auxiliar-de-educacao-infantil-arqhuman-srkorq5j?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-a-de-enfermagem-coleta-vacinacao-e-teste-do-pezinho-dasa-ziwzooiy",
       "name": "Dasa",
       "role": "Técnico(a) de Enfermagem – Coleta, Vacinação e Teste do Pezinho",
@@ -285,6 +263,17 @@
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-eletroencefalograma-vaga-temporaria-hospital-pequeno-princ",
+      "name": "HOSPITAL PEQUENO PRÍNCIPE",
+      "role": "Técnico de Enfermagem - Eletroencefalograma - Vaga Temporária",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-eletroencefalograma-vaga-temporaria-hospital-pequeno-principe-iw5r5bez?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7",
