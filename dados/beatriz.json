@@ -199,17 +199,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-enfermagem-uti-neonatal-i-curitiba-pr-pagina-de-carreira-mc7j4lmz",
-      "name": "Página de Carreira",
-      "role": "TECNICO ENFERMAGEM UTI NEONATAL I CURITIBA (PR)",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-enfermagem-uti-neonatal-i-curitiba-pr-pagina-de-carreira-mc7j4lmz?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-",
       "name": "Instituto Transforma Edu",
       "role": "2027 - Professor de Apoio Educacional Especializado | Curitiba",
@@ -287,23 +276,23 @@
       "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg",
-      "name": "GRUPO EDUCAVIX",
-      "role": "Recepcionista Comercial Escola de Música",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k",
       "name": "Grupo Jobz",
       "role": "Recepcionista Comercial - Escola de Música",
       "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg",
+      "name": "GRUPO EDUCAVIX",
+      "role": "Recepcionista Comercial Escola de Música",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -425,6 +414,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consultoria-mqqd24yd?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-servopa-matriz-servopa-onbtz5e3",
+      "name": "SERVOPA",
+      "role": "Recepcionista - Servopa Matriz",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-servopa-matriz-servopa-onbtz5e3?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

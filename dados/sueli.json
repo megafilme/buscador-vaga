@@ -342,17 +342,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-farmacia-hospitalar-hospital-angelina-caron-6wpnrodh",
-      "name": "Hospital Angelina Caron",
-      "role": "Auxiliar de Farmácia Hospitalar",
-      "area": "Pinhais, PR",
-      "zone": "pinhais",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-hospitalar-hospital-angelina-caron-6wpnrodh?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-auxiliar-de-farmacia-pilar-hospital-carreiras-vera-cruz-hospital-4l7ec5n2",
       "name": "Carreiras Vera Cruz Hospital",
       "role": "Auxiliar de Farmácia / Pilar Hospital",
@@ -1156,17 +1145,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnica-de-enfermagem-chacur-e-bordin-aekxnapj",
-      "name": "CHACUR E BORDIN",
-      "role": "Técnica de Enfermagem",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnica-de-enfermagem-chacur-e-bordin-aekxnapj?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-hospital-costantini-2dubt7wi",
       "name": "Hospital Costantini",
       "role": "Técnico de Enfermagem",
@@ -1382,6 +1360,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-home-care-curitiba-r-hm-cooperativa-de-profissionais-autonomos-da-area-da-saude-mjagzf3k?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-laboratorio-rh-center-trabalho-temporario-ltda-g75ad622",
+      "name": "Rh center trabalho temporario ltda",
+      "role": "Técnico de Enfermagem - Laboratório",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-laboratorio-rh-center-trabalho-temporario-ltda-g75ad622?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1624,6 +1613,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-pr-portao-orthodontic-brasil-ebwb6qbb?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-jr-pl-novare-rh-3yh5rm32",
+      "name": "Novare rh",
+      "role": "Recepcionista JR/PL",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-jr-pl-novare-rh-3yh5rm32?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
