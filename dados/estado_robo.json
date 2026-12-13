@@ -272,23 +272,6 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k": {
-      "visto": "2026-12-12",
-      "fonte": "freehire",
-      "score": 40,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "api-recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k",
-        "name": "Grupo Jobz",
-        "role": "Recepcionista Comercial - Escola de Música",
-        "area": "Curitiba - PR, Paraná",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-recepcionista-comercial-escola-de-musica-grupo-educavix-owsyjahg": {
       "visto": "2026-12-12",
       "fonte": "freehire",
@@ -306,21 +289,21 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-recepcionista-servopa-matriz-servopa-onbtz5e3": {
+    "api-recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k": {
       "visto": "2026-12-12",
       "fonte": "freehire",
-      "score": 20,
+      "score": 40,
       "categoria": "Escola — recepção/administrativo",
       "vaga": {
-        "id": "api-recepcionista-servopa-matriz-servopa-onbtz5e3",
-        "name": "SERVOPA",
-        "role": "Recepcionista - Servopa Matriz",
-        "area": "Curitiba, PR, Brasil",
+        "id": "api-recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k",
+        "name": "Grupo Jobz",
+        "role": "Recepcionista Comercial - Escola de Música",
+        "area": "Curitiba - PR, Paraná",
         "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-servopa-matriz-servopa-onbtz5e3?src=web",
+        "source": "https://freehire.me/api/v1/go/recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k?src=web",
         "wa": "",
         "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-tecnico-de-enfermagem-eletroencefalograma-vaga-temporaria-hospital-pequeno-princ": {
@@ -1192,23 +1175,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-tecnica-de-enfermagem-clinica-medica-b7jznr25": {
-      "visto": "2026-12-12",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "api-tecnica-de-enfermagem-clinica-medica-b7jznr25",
-        "name": "Clinica Médica",
-        "role": "Técnica de Enfermagem",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/tecnica-de-enfermagem-clinica-medica-b7jznr25?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-tecnica-de-enfermagem-chacur-e-bordin-aekxnapj": {
       "visto": "2026-12-12",
       "fonte": "freehire",
@@ -1600,23 +1566,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru": {
-      "visto": "2026-12-12",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru",
-        "name": "Rhf talentos",
-        "role": "Atendente de Farmácia de Manipulação",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3": {
       "visto": "2026-12-12",
       "fonte": "freehire",
@@ -1906,23 +1855,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah": {
-      "visto": "2026-12-12",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah",
-        "name": "CLAMED Lojas",
-        "role": "(PP) Atendente de Farmácia | CIC - CURITIBA/PR",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc": {
       "visto": "2026-12-12",
       "fonte": "freehire",
@@ -1969,23 +1901,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-centro-curitiba-pr-exclusivo-para-pessoas-com-deficiencia-clamed-lojas-ywvhwebv?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw": {
-      "visto": "2026-12-12",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw",
-        "name": "MANOELLA DALLEDONNE",
-        "role": "Recepcionista Clínica Radioterapia - Mercês",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

@@ -155,17 +155,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru",
-      "name": "Rhf talentos",
-      "role": "Atendente de Farmácia de Manipulação",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3",
       "name": "RHF Talentos Matriz",
       "role": "Atendente de Farmácia de Manipulação",
@@ -815,17 +804,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah",
-      "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia | CIC - CURITIBA/PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-cic-curitiba-pr-clamed-lojas-qis4lhah?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - CIDADE INDUSTRIIAL | CURITIBA/PR",
@@ -1013,17 +991,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw",
-      "name": "MANOELLA DALLEDONNE",
-      "role": "Recepcionista Clínica Radioterapia - Mercês",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-radioterapia-merces-manoella-dalledonne-3jz3vhsw?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-comercial-clinica-de-cirurgia-estetica-glasses-santana-costa-dgm5h",
       "name": "GLASSES SANTANA COSTA",
       "role": "Recepcionista /Comercial - Clinica de Cirurgia Estética",
@@ -1184,17 +1151,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnica-de-enfermagem-hospital-plastica-pbc7sywv?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnica-de-enfermagem-clinica-medica-b7jznr25",
-      "name": "Clinica Médica",
-      "role": "Técnica de Enfermagem",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnica-de-enfermagem-clinica-medica-b7jznr25?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
