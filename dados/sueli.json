@@ -419,17 +419,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-balconista-de-farmacia-bacacheri-comercio-de-medicamentos-maeoka-ltda-e5r3yzls",
-      "name": "Comércio de Medicamentos Maeoka Ltda",
-      "role": "Balconista de Farmácia - Bacacheri",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/balconista-de-farmacia-bacacheri-comercio-de-medicamentos-maeoka-ltda-e5r3yzls?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-balconista-de-farmacia-batel-curitiba-grupo-dpsp-kkvucikj",
       "name": "Grupo DPSP",
       "role": "Balconista de Farmácia - BATEL / CURITIBA",
@@ -557,50 +546,6 @@
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
       "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI5ODMyNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-pessoa-tecnica-de-enfermagem-hsmc-grupo-marista-xbugtscx",
-      "name": "Grupo Marista",
-      "role": "Pessoa Técnica de Enfermagem | HSMC",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-hsmc-grupo-marista-xbugtscx?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12721009",
-      "name": "Hospital São Marcelino Champagnat",
-      "role": "Pessoa Técnica de Enfermagem | HSMC",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hospitalsaomarcelinochampagnat.gupy.io/job/eyJqb2JJZCI6MTI3MjEwMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-pessoa-tecnica-de-enfermagem-huc-grupo-marista-5ysrvzuy",
-      "name": "Grupo Marista",
-      "role": "Pessoa Técnica de Enfermagem | HUC",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-huc-grupo-marista-5ysrvzuy?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12721592",
-      "name": "Hospital Universitário Cajuru",
-      "role": "Pessoa Técnica de Enfermagem | HUC",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI3MjE1OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -1299,28 +1244,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-a-de-enfermagem-curitiba-pr-nina-saude-fxwciwoj",
-      "name": "Nina Saúde",
-      "role": "Técnico(a) de Enfermagem - Curitiba, PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-curitiba-pr-nina-saude-fxwciwoj?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-do-trabalho-rh-genoma-ltda-54e4ilmt",
-      "name": "RH Genoma LTDA",
-      "role": "Técnico de Enfermagem do Trabalho",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-do-trabalho-rh-genoma-ltda-54e4ilmt?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-eletroencefalograma-vaga-temporaria-hospital-pequeno-princ",
       "name": "HOSPITAL PEQUENO PRÍNCIPE",
       "role": "Técnico de Enfermagem - Eletroencefalograma - Vaga Temporária",
@@ -1382,17 +1305,6 @@
       "area": "Curitiba - PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-irmandade-da-santa-casa-de-misericordia-de-curitiba-ayvclsoz?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7",
-      "name": "HOSPITAL PEQUENO PRÍNCIPE",
-      "role": "Técnico de Enfermagem - Setor Unidade de Internação",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7mjil?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

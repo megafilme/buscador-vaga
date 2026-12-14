@@ -265,17 +265,6 @@
       "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7",
-      "name": "HOSPITAL PEQUENO PRÍNCIPE",
-      "role": "Técnico de Enfermagem - Setor Unidade de Internação",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-setor-unidade-de-internacao-hospital-pequeno-principe-2px7mjil?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-comercial-escola-de-musica-grupo-jobz-26orag3k",
       "name": "Grupo Jobz",
       "role": "Recepcionista Comercial - Escola de Música",
@@ -348,17 +337,6 @@
       "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-ptadotjc?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-enfermagem-ambulatorial-curitiba-pr-pagina-de-carreira-vmfd2x72",
-      "name": "Página de Carreira",
-      "role": "TECNICO ENFERMAGEM AMBULATORIAL | CURITIBA (PR)",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-enfermagem-ambulatorial-curitiba-pr-pagina-de-carreira-vmfd2x72?src=web",
       "wa": "",
       "email": "",
       "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
