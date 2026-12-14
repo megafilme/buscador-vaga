@@ -122,6 +122,17 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-professor-a-regente-educacao-infantil-grupo-positivo-qd4yzddr",
+      "name": "Grupo Positivo",
+      "role": "PROFESSOR(A) REGENTE EDUCAÇÃO INFANTIL",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/professor-a-regente-educacao-infantil-grupo-positivo-qd4yzddr?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-a-de-enfermagem-coleta-vacinacao-e-teste-do-pezinho-dasa-ziwzooiy",
       "name": "Dasa",
       "role": "Técnico(a) de Enfermagem – Coleta, Vacinação e Teste do Pezinho",
@@ -309,12 +320,12 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12736932",
+      "id": "gupy-12897890",
       "name": "Grupo Positivo",
       "role": "TÉCNICO(A) DE ENFERMAGEM",
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
-      "source": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI3MzY5MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI4OTc4OTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
