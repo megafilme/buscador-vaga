@@ -67,28 +67,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-de-farmacia-118880-manpower-baw3dpkp",
-      "name": "Manpower",
-      "role": "Atendente de Farmácia-118880",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-118880-manpower-baw3dpkp?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-atendente-de-farmacia-118881-manpower-cy4hsqgh",
-      "name": "Manpower",
-      "role": "Atendente de Farmácia-118881",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-118881-manpower-cy4hsqgh?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-atendente-de-farmacia-120172-manpower-j3widojp",
       "name": "Manpower",
       "role": "Atendente de Farmácia-120172",
@@ -452,17 +430,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-pessoa-auxiliar-de-enfermagem-fluxista-huc-grupo-marista-yzzn5thd",
-      "name": "Grupo Marista",
-      "role": "Pessoa Auxiliar de Enfermagem Fluxista | HUC",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pessoa-auxiliar-de-enfermagem-fluxista-huc-grupo-marista-yzzn5thd?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-pessoa-tecnica-de-enfermagem-centro-cirurgico-hsmc-grupo-marista-ai7gbppj",
       "name": "Grupo Marista",
       "role": "Pessoa Técnica de Enfermagem | Centro Cirúrgico | HSMC",
@@ -604,6 +571,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pessoa-tecnica-de-enfermagem-pronto-socorro-huc-grupo-marista-arvrxhcy",
+      "name": "Grupo Marista",
+      "role": "Pessoa Técnica de Enfermagem | Pronto Socorro | HUC",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pessoa-tecnica-de-enfermagem-pronto-socorro-huc-grupo-marista-arvrxhcy?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "gupy-13029669",
@@ -771,6 +749,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-13030528",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - CABRAL | CURITIBA/PR",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwMzA1MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-pp-atendente-de-farmacia-centro-curitiba-pr-exclusivo-para-pessoas-com-deficienc",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - CENTRO | CURITIBA/PR - Exclusivo para pessoas com deficiência",
@@ -826,15 +815,15 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-13031173",
+      "id": "api-pp-atendente-de-farmacia-santa-felicidade-curitiba-pr-clamed-lojas-fyuntmya",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - Santa Felicidade | Curitiba/PR",
-      "area": "Curitiba, Paraná",
+      "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwMzExNzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-santa-felicidade-curitiba-pr-clamed-lojas-fyuntmya?src=web",
       "wa": "",
       "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc",
@@ -1112,6 +1101,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-hospitalar-porto-seguro-clinica-e-pensao-protegida-w2g4gezg",
+      "name": "PORTO SEGURO CLINICA E PENSAO PROTEGIDA",
+      "role": "Recepcionista Hospitalar",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospitalar-porto-seguro-clinica-e-pensao-protegida-w2g4gezg?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-hospitalar-4xkvaq2v",
       "name": "-",
       "role": "Recepcionista Hospitalar",
@@ -1376,17 +1376,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-home-care-curitiba-r-hm-cooperativa-de-profissionais-auton",
-      "name": "HM COOPERATIVA DE PROFISSIONAIS AUTONOMOS DA AREA DA SAUDE",
-      "role": "TÉCNICO DE ENFERMAGEM HOME CARE - CURITIBA R",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-home-care-curitiba-r-hm-cooperativa-de-profissionais-autonomos-da-area-da-saude-mjagzf3k?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-laboratorio-rh-center-trabalho-temporario-ltda-g75ad622",
       "name": "Rh center trabalho temporario ltda",
       "role": "Técnico de Enfermagem - Laboratório",
@@ -1602,17 +1591,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-intera-talent-hacking-qf4sj5kl?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-curitiba-pr-confidencial-v7zwen3h",
-      "name": "confidencial",
-      "role": "Recepcionista | Curitiba - PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-pr-confidencial-v7zwen3h?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

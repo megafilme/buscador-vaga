@@ -122,6 +122,28 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-professor-a-auxiliar-educacao-infantil-grupo-positivo-4qr4hzzg",
+      "name": "Grupo Positivo",
+      "role": "PROFESSOR(A) AUXILIAR EDUCAÇÃO INFANTIL",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/professor-a-auxiliar-educacao-infantil-grupo-positivo-4qr4hzzg?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-professor-a-auxiliar-educacao-infantil-01-a-06-anos-grupo-positivo-ft7aa6tv",
+      "name": "Grupo Positivo",
+      "role": "PROFESSOR(A) AUXILIAR EDUCAÇÃO INFANTIL | 01 A 06 ANOS",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/professor-a-auxiliar-educacao-infantil-01-a-06-anos-grupo-positivo-ft7aa6tv?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-professor-a-regente-educacao-infantil-grupo-positivo-qd4yzddr",
       "name": "Grupo Positivo",
       "role": "PROFESSOR(A) REGENTE EDUCAÇÃO INFANTIL",
