@@ -56,6 +56,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-2410-tecnico-de-enfermagem-atencao-domiciliar-unimed-curitiba-xvqtvzcm",
+      "name": "UNIMED CURITIBA",
+      "role": "2410 TÉCNICO DE ENFERMAGEM - ATENÇÃO DOMICILIAR",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/2410-tecnico-de-enfermagem-atencao-domiciliar-unimed-curitiba-xvqtvzcm?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-2410-tecnico-de-enfermagem-atencao-domiciliar-a-priori-excelencia-em-recursos-hu",
       "name": "A PRIORI EXCELÊNCIA EM RECURSOS HUMANOS",
       "role": "2410 TÉCNICO DE ENFERMAGEM - ATENÇÃO DOMICILIAR",
@@ -903,12 +914,45 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12974753",
+      "id": "api-recepcionista-12x36-diurno-cedip-bom-retiro-carreiras-vera-cruz-hospital-6x3geuk",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Recepcionista (12x36 diurno) / CEDIP Bom Retiro",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-12x36-diurno-cedip-bom-retiro-carreiras-vera-cruz-hospital-6x3geukj?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12988485",
       "name": "Carreiras Pilar Hospital",
-      "role": "Recepcionista (12x36) / CEDIP Bom Retiro",
+      "role": "Recepcionista (12x36 diurno) / CEDIP Bom Retiro",
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
-      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NzQ3NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5ODg0ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-12x36-noturno-cedip-bom-retiro-carreiras-vera-cruz-hospital-7b3chi",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Recepcionista (12x36 noturno) / CEDIP Bom Retiro",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-12x36-noturno-cedip-bom-retiro-carreiras-vera-cruz-hospital-7b3chihb?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12974434",
+      "name": "Carreiras Pilar Hospital",
+      "role": "Recepcionista (12x36 noturno) / CEDIP Bom Retiro",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5NzQ0MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -980,23 +1024,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-comercial-clinica-de-cirurgia-estetica-glasses-santana-costa-dgm5h",
+      "id": "api-recepcionista-clinica-medica-glasses-santana-costa-ulil65ec",
       "name": "GLASSES SANTANA COSTA",
-      "role": "Recepcionista /Comercial - Clinica de Cirurgia Estética",
-      "area": "Curitiba, PR",
+      "role": "Recepcionista ClÍnica Médica",
+      "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-clinica-de-cirurgia-estetica-glasses-santana-costa-dgm5hgry?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-comercial-clinica-estetica-glasses-santana-costa-w5prip5e",
-      "name": "GLASSES SANTANA COSTA",
-      "role": "Recepcionista Comercial - Clinica Estética",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-clinica-estetica-glasses-santana-costa-w5prip5e?src=web",
+      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-ulil65ec?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1041,6 +1074,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-estagio-realiza-integracao-e-gestao-de-estagios-nnnmgibp?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-de-clinica-medica-cmp-laser-kl4dyjv5",
+      "name": "CMP LASER",
+      "role": "Recepcionista de Clínica Médica",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-medica-cmp-laser-kl4dyjv5?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1145,6 +1189,28 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-laudos-12x36-diurno-cedip-alto-da-xv-carreiras-vera-cruz-hospital-",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Recepcionista Laudos (12x36 diurno) / CEDIP Alto da XV",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-laudos-12x36-diurno-cedip-alto-da-xv-carreiras-vera-cruz-hospital-hkhmb4ik?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-13022593",
+      "name": "Carreiras Pilar Hospital",
+      "role": "Recepcionista Laudos (12x36 diurno) / CEDIP Alto da XV",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTMwMjI1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-para-clinica-medica-em-curitiba-pr-fg-business-otd3hpbr",
       "name": "FG BUSINESS",
       "role": "Recepcionista para Clínica Médica em Curitiba/PR",
@@ -1239,17 +1305,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-banco-de-talentos-hospital-inc-hospital-inc-ndp6um6q?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-cedip-alto-xv-carreiras-vera-cruz-hospital-ntmp5g5e",
-      "name": "Carreiras Vera Cruz Hospital",
-      "role": "Técnico de Enfermagem / CEDIP Alto XV",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-alto-xv-carreiras-vera-cruz-hospital-ntmp5g5e?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1503,28 +1558,6 @@
       "area": "Pinhais, PR",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-rh-curitiba-4bml6jyh",
-      "name": "RH CURITIBA",
-      "role": "RECEPCIONISTA",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-4bml6jyh?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-glasses-santana-costa-2kqig7rd",
-      "name": "GLASSES SANTANA COSTA",
-      "role": "Recepcionista",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-glasses-santana-costa-2kqig7rd?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
