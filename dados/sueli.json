@@ -749,15 +749,15 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-13030528",
+      "id": "api-pp-atendente-de-farmacia-cabral-curitiba-pr-clamed-lojas-x5q3p55a",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - CABRAL | CURITIBA/PR",
-      "area": "Curitiba, Paraná",
+      "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwMzA1MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-cabral-curitiba-pr-clamed-lojas-x5q3p55a?src=web",
       "wa": "",
       "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-pp-atendente-de-farmacia-centro-curitiba-pr-exclusivo-para-pessoas-com-deficienc",
@@ -832,17 +832,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-pr-a-tecnico-de-enfermagem-ii-pr-grupo-fleury-75s5jie6",
-      "name": "Grupo Fleury",
-      "role": "PR A+ - Tecnico de Enfermagem II - PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pr-a-tecnico-de-enfermagem-ii-pr-grupo-fleury-75s5jie6?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1332,12 +1321,12 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-a-de-enfermagem-coleta-vacinacao-e-teste-do-pezinho-dasa-ziwzooiy",
-      "name": "Dasa",
-      "role": "Técnico(a) de Enfermagem – Coleta, Vacinação e Teste do Pezinho",
+      "id": "api-tecnico-de-enfermagem-do-trabalho-curitiba-pr-imtep-saude-empresarial-k7ebweod",
+      "name": "Imtep saúde empresarial",
+      "role": "Técnico de Enfermagem do Trabalho - Curitiba/PR",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-coleta-vacinacao-e-teste-do-pezinho-dasa-ziwzooiy?src=web",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-do-trabalho-curitiba-pr-imtep-saude-empresarial-k7ebweod?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1525,17 +1514,6 @@
       "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-4bml6jyh?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-no-perfil-agencia-de-empregos-56zr74vl",
-      "name": "NO PERFIL - AGENCIA DE EMPREGOS",
-      "role": "RECEPCIONISTA",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-no-perfil-agencia-de-empregos-56zr74vl?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
