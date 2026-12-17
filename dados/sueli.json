@@ -1607,6 +1607,17 @@
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-shine-up-hr-w3a6cfci",
+      "name": "SHINE UP HR",
+      "role": "Recepcionista",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-shine-up-hr-w3a6cfci?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-no-perfil-agencia-de-empregos-z4cliivb",
       "name": "NO PERFIL - AGENCIA DE EMPREGOS",
       "role": "RECEPCIONISTA",
