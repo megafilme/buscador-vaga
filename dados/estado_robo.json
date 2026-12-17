@@ -340,6 +340,23 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-inspetor-a-escolar-agua-verde-grupo-positivo-xufym4td": {
+      "visto": "2026-12-17",
+      "fonte": "freehire",
+      "score": 45,
+      "categoria": "Escola / educação infantil",
+      "vaga": {
+        "id": "api-inspetor-a-escolar-agua-verde-grupo-positivo-xufym4td",
+        "name": "Grupo Positivo",
+        "role": "INSPETOR(A) ESCOLAR | ÁGUA VERDE",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/inspetor-a-escolar-agua-verde-grupo-positivo-xufym4td?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga": {
       "visto": "2026-12-17",
       "fonte": "freehire",
@@ -539,23 +556,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI4NjIwMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12692506": {
-      "visto": "2026-12-17",
-      "fonte": "gupy",
-      "score": 45,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "gupy-12692506",
-        "name": "Grupo Positivo",
-        "role": "INSPETOR(A) ESCOLAR | ÁGUA VERDE",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://positivo.gupy.io/job/eyJqb2JJZCI6MTI2OTI1MDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -1719,6 +1719,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-pp-atendente-de-farmacia-pinheirinho-curitiba-pr-clamed-lojas-u4qlpvur": {
+      "visto": "2026-12-17",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-pp-atendente-de-farmacia-pinheirinho-curitiba-pr-clamed-lojas-u4qlpvur",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - PINHEIRINHO | CURITIBA/PR",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-pinheirinho-curitiba-pr-clamed-lojas-u4qlpvur?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-pp-atendente-de-farmacia-cabral-curitiba-pr-clamed-lojas-x5q3p55a": {
       "visto": "2026-12-17",
       "fonte": "freehire",
@@ -1799,23 +1816,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-portao-curitiba-parana-clamed-lojas-npmawhla?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc": {
-      "visto": "2026-12-17",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc",
-        "name": "CLAMED Lojas",
-        "role": "(PP) Atendente de Farmácia - VILA HAUER | CURITIBA/PR",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

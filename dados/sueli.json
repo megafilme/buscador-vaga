@@ -815,6 +815,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-pp-atendente-de-farmacia-pinheirinho-curitiba-pr-clamed-lojas-u4qlpvur",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - PINHEIRINHO | CURITIBA/PR",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-pinheirinho-curitiba-pr-clamed-lojas-u4qlpvur?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-pp-atendente-de-farmacia-portao-curitiba-parana-clamed-lojas-npmawhla",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - PORTAO | CURITIBA/PARANA",
@@ -832,17 +843,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-santa-felicidade-curitiba-pr-clamed-lojas-fyuntmya?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc",
-      "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia - VILA HAUER | CURITIBA/PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-vila-hauer-curitiba-pr-clamed-lojas-6gyki2zc?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
