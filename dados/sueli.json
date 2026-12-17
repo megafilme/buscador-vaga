@@ -1596,12 +1596,12 @@
       "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv",
-      "name": "Agilidade gestão de pessoas e soluções",
+      "id": "api-recepcionista-shine-up-gestao-de-pessoas-yzhcxkwg",
+      "name": "Shine Up Gestão de Pessoas",
       "role": "Recepcionista",
-      "area": "Pinhais, PR",
-      "zone": "pinhais",
-      "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv?src=web",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-shine-up-gestao-de-pessoas-yzhcxkwg?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1613,6 +1613,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-no-perfil-agencia-de-empregos-z4cliivb?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-rh-curitiba-h7nujaxj",
+      "name": "Rh curitiba",
+      "role": "RECEPCIONISTA",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-h7nujaxj?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
