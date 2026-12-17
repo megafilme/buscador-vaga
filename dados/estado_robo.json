@@ -221,23 +221,6 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-auxiliar-de-escritorio-ast-consultoria-mqqd24yd": {
-      "visto": "2026-12-16",
-      "fonte": "freehire",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "api-auxiliar-de-escritorio-ast-consultoria-mqqd24yd",
-        "name": "AST CONSULTORIA",
-        "role": "Auxiliar de Escritório",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consultoria-mqqd24yd?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd": {
       "visto": "2026-12-16",
       "fonte": "freehire",
@@ -253,6 +236,23 @@
         "wa": "",
         "email": "",
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-auxiliar-de-escritorio-ast-consultoria-mqqd24yd": {
+      "visto": "2026-12-16",
+      "fonte": "freehire",
+      "score": 20,
+      "categoria": "Escola — recepção/administrativo",
+      "vaga": {
+        "id": "api-auxiliar-de-escritorio-ast-consultoria-mqqd24yd",
+        "name": "AST CONSULTORIA",
+        "role": "Auxiliar de Escritório",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consultoria-mqqd24yd?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-pt": {
@@ -338,6 +338,23 @@
         "wa": "",
         "email": "",
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga": {
+      "visto": "2026-12-16",
+      "fonte": "freehire",
+      "score": 45,
+      "categoria": "Enfermagem pediátrica/neonatal",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga",
+        "name": "HOSPITAL PEQUENO PRÍNCIPE",
+        "role": "Técnico de Enfermagem (centro Cirúrgico)",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-tecnico-de-enfermagem-eletroencefalograma-vaga-temporaria-hospital-pequeno-princ": {
@@ -784,6 +801,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp": {
+      "visto": "2026-12-16",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp",
+        "name": "Carreiras Vera Cruz Hospital",
+        "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hospital-f4jhebjl?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-tecnico-de-enfermagem-do-trabalho-curitiba-pr-imtep-saude-empresarial-k7ebweod": {
       "visto": "2026-12-16",
       "fonte": "freehire",
@@ -796,6 +830,23 @@
         "area": "Curitiba, PR",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-do-trabalho-curitiba-pr-imtep-saude-empresarial-k7ebweod?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga": {
+      "visto": "2026-12-16",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga",
+        "name": "HOSPITAL PEQUENO PRÍNCIPE",
+        "role": "Técnico de Enfermagem (centro Cirúrgico)",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1326,6 +1377,23 @@
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-auxiliar-de-loja-farmacias-nissei-kclzuos2": {
+      "visto": "2026-12-16",
+      "fonte": "freehire",
+      "score": 45,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-auxiliar-de-loja-farmacias-nissei-kclzuos2",
+        "name": "Farmácias Nissei",
+        "role": "Auxiliar de Loja",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/auxiliar-de-loja-farmacias-nissei-kclzuos2?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-auxiliar-de-farmacia-hospital-das-nacoes-odexal3m": {
@@ -2008,6 +2076,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-no-perfil-agencia-de-empregos-z4cliivb": {
+      "visto": "2026-12-16",
+      "fonte": "freehire",
+      "score": 40,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-no-perfil-agencia-de-empregos-z4cliivb",
+        "name": "NO PERFIL - AGENCIA DE EMPREGOS",
+        "role": "RECEPCIONISTA",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-no-perfil-agencia-de-empregos-z4cliivb?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-clinica-medica-3yw7jtbu": {
       "visto": "2026-12-16",
       "fonte": "freehire",
@@ -2482,6 +2567,23 @@
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13042459": {
+      "visto": "2026-12-16",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "gupy-13042459",
+        "name": "Carreiras Pilar Hospital",
+        "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTMwNDI0NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
     "gupy-13029669": {

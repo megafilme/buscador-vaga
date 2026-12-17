@@ -1310,6 +1310,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga",
+      "name": "HOSPITAL PEQUENO PRÍNCIPE",
+      "role": "Técnico de Enfermagem (centro Cirúrgico)",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d",
       "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
       "role": "Técnico de Enfermagem/Centro Cirúrgico",
@@ -1442,6 +1453,28 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hospital-f4jhebjl?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-13042459",
+      "name": "Carreiras Pilar Hospital",
+      "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTMwNDI0NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-unidades-de-internacao-pilar-hospital-carreiras-vera-cruz-",
       "name": "Carreiras Vera Cruz Hospital",
       "role": "Técnico de Enfermagem Unidades de Internação / Pilar Hospital",
@@ -1552,12 +1585,34 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-auxiliar-de-loja-farmacias-nissei-kclzuos2",
+      "name": "Farmácias Nissei",
+      "role": "Auxiliar de Loja",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-loja-farmacias-nissei-kclzuos2?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv",
       "name": "Agilidade gestão de pessoas e soluções",
       "role": "Recepcionista",
       "area": "Pinhais, PR",
       "zone": "pinhais",
       "source": "https://freehire.me/api/v1/go/recepcionista-agilidade-gestao-de-pessoas-e-solucoes-phkdjpyv?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-no-perfil-agencia-de-empregos-z4cliivb",
+      "name": "NO PERFIL - AGENCIA DE EMPREGOS",
+      "role": "RECEPCIONISTA",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-no-perfil-agencia-de-empregos-z4cliivb?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
