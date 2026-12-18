@@ -1035,17 +1035,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-comercial-clinica-estetica-glasses-santana-costa-vllwejpe",
-      "name": "GLASSES SANTANA COSTA",
-      "role": "Recepcionista Comercial - Clinica Estética",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-clinica-estetica-glasses-santana-costa-vllwejpe?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-curitiba-leve-saude-ogakhpwu",
       "name": "Leve Saúde",
       "role": "RECEPCIONISTA - CURITIBA",
@@ -1316,6 +1305,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-banco-de-talentos-hospital-inc-hospital-inc-ndp6um6q?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n",
+      "name": "Carreiras Vera Cruz Hospital",
+      "role": "Técnico de Enfermagem / CEDIP Bom Retiro",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1640,17 +1640,6 @@
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-no-perfil-agencia-de-empregos-z4cliivb",
-      "name": "NO PERFIL - AGENCIA DE EMPREGOS",
-      "role": "RECEPCIONISTA",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-no-perfil-agencia-de-empregos-z4cliivb?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-rh-curitiba-h7nujaxj",
       "name": "Rh curitiba",
       "role": "RECEPCIONISTA",
@@ -1668,17 +1657,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-brilhar-rh-cu6ormj4?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-comercial-rhf-talentos-mlyg4zeg",
-      "name": "Rhf talentos",
-      "role": "Recepcionista Comercial",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-comercial-rhf-talentos-mlyg4zeg?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
