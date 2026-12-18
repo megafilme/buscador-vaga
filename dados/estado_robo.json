@@ -920,18 +920,18 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n": {
+    "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-chtsebfu": {
       "visto": "2026-12-18",
       "fonte": "freehire",
       "score": 50,
       "categoria": "Enfermagem",
       "vaga": {
-        "id": "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n",
+        "id": "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-chtsebfu",
         "name": "Carreiras Vera Cruz Hospital",
         "role": "Técnico de Enfermagem / CEDIP Bom Retiro",
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n?src=web",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-chtsebfu?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1430,6 +1430,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-pessoa-auxiliar-de-enfermagem-fluxista-huc-grupo-marista-yzzn5thd": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-pessoa-auxiliar-de-enfermagem-fluxista-huc-grupo-marista-yzzn5thd",
+        "name": "Grupo Marista",
+        "role": "Pessoa Auxiliar de Enfermagem Fluxista | HUC",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/pessoa-auxiliar-de-enfermagem-fluxista-huc-grupo-marista-yzzn5thd?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-auxiliar-de-loja-farmacias-nissei-kclzuos2": {
       "visto": "2026-12-18",
       "fonte": "freehire",
@@ -1799,6 +1816,40 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-sao-paulo-morumbi-5pwcisng?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-dc-atendente-de-farmacia-portao-curitiba-pr-clamed-lojas-2odtvms4": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-dc-atendente-de-farmacia-portao-curitiba-pr-clamed-lojas-2odtvms4",
+        "name": "CLAMED Lojas",
+        "role": "(DC) Atendente de Farmácia - PORTÃO | CURITIBA/PR",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/dc-atendente-de-farmacia-portao-curitiba-pr-clamed-lojas-2odtvms4?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-pp-atendente-de-farmacia-novo-mundo-curitiba-pr-clamed-lojas-wtotltkg": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-pp-atendente-de-farmacia-novo-mundo-curitiba-pr-clamed-lojas-wtotltkg",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - NOVO MUNDO| CURITIBA/PR",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-novo-mundo-curitiba-pr-clamed-lojas-wtotltkg?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -2331,6 +2382,23 @@
         "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-pilar-hospital-carreiras-vera-cruz-hospital-sigr3y6o": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-pilar-hospital-carreiras-vera-cruz-hospital-sigr3y6o",
+        "name": "Carreiras Vera Cruz Hospital",
+        "role": "Recepcionista / Pilar Hospital",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-pilar-hospital-carreiras-vera-cruz-hospital-sigr3y6o?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-laudos-12x36-diurno-cedip-alto-da-xv-carreiras-vera-cruz-hospital-": {
       "visto": "2026-12-18",
       "fonte": "freehire",
@@ -2581,23 +2649,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/recepcionista-atendente-clinica-cabral-nkjwlc3z?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-12x36-cedip-bom-retiro-carreiras-vera-cruz-hospital-dzk3snvf": {
-      "visto": "2026-12-18",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-12x36-cedip-bom-retiro-carreiras-vera-cruz-hospital-dzk3snvf",
-        "name": "Carreiras Vera Cruz Hospital",
-        "role": "Recepcionista (12x36) / CEDIP Bom Retiro",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-12x36-cedip-bom-retiro-carreiras-vera-cruz-hospital-dzk3snvf?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -3351,18 +3402,18 @@
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
-    "gupy-13050367": {
+    "gupy-13050221": {
       "visto": "2026-12-18",
       "fonte": "gupy",
       "score": 50,
       "categoria": "Farmácia",
       "vaga": {
-        "id": "gupy-13050367",
+        "id": "gupy-13050221",
         "name": "CLAMED Lojas",
-        "role": "(PP) Atendente de Farmácia - Centro | CURITIBA/PR",
+        "role": "(PP) Atendente de Farmácia - CENTRO | Curitiba/PR",
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
-        "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwNTAzNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwNTAyMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
