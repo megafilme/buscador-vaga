@@ -122,6 +122,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-atendente-de-farmacia-curitiba-81781-egalite-gcjlsnye",
+      "name": "EGALITE",
+      "role": "Atendente de Farmácia - Curitiba - 81781",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-curitiba-81781-egalite-gcjlsnye?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-13018333",
       "name": "confidencial1826 (Gupy)",
       "role": "Atendente de Farmácia - CURITIBA/PR",
@@ -142,6 +153,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-atendente-de-farmacia-curitiba-reposicao-87896-egalite-rghpiflj",
+      "name": "EGALITE",
+      "role": "Atendente de Farmácia - Curitiba - Reposição - 87896",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-curitiba-reposicao-87896-egalite-rghpiflj?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3",
@@ -439,6 +461,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-12980744",
+      "name": "Hospital Universitário Cajuru",
+      "role": "Pessoa Auxiliar de Enfermagem Fluxista | HUC",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI5ODA3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-pessoa-tecnica-de-enfermagem-centro-cirurgico-hsmc-grupo-marista-ai7gbppj",
@@ -1178,6 +1211,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-i-hospital-pequeno-principe-yregrnej",
+      "name": "Hospital Pequeno Príncipe",
+      "role": "Recepcionista I",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-i-hospital-pequeno-principe-yregrnej?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-inc-imagem-hospital-inc-f5gwktw6",
       "name": "Hospital INC",
       "role": "Recepcionista - INC Imagem",
@@ -1220,6 +1264,17 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-13027763",
+      "name": "Carreiras Pilar Hospital",
+      "role": "Recepcionista / Pilar Hospital",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTMwMjc3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-tecnica-de-enfermagem-hospital-plastica-pbc7sywv",
@@ -1294,6 +1349,28 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "gupy-13037364",
+      "name": "DaVita Tratamento Renal - Serviços Assistenciais aos Pacientes",
+      "role": "Técnico de Enfermagem",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://servicosassistenciais.gupy.io/job/eyJqb2JJZCI6MTMwMzczNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-aph-90045-egalite-vq7doj3g",
+      "name": "EGALITE",
+      "role": "Técnico de Enfermagem APH -90045",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-aph-90045-egalite-vq7doj3g?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

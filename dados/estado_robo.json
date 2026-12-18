@@ -801,6 +801,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-tecnico-de-enfermagem-aph-90045-egalite-vq7doj3g": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-aph-90045-egalite-vq7doj3g",
+        "name": "EGALITE",
+        "role": "Técnico de Enfermagem APH -90045",
+        "area": "Curitiba - PR, Paraná",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-aph-90045-egalite-vq7doj3g?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp": {
       "visto": "2026-12-18",
       "fonte": "freehire",
@@ -1527,6 +1544,40 @@
         "area": "Curitiba - PR, Paraná",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/auxiliar-de-laboratorio-farmacia-de-manipulacao-rhf-talentos-matriz-sfpbj5kw?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-atendente-de-farmacia-curitiba-81781-egalite-gcjlsnye": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-atendente-de-farmacia-curitiba-81781-egalite-gcjlsnye",
+        "name": "EGALITE",
+        "role": "Atendente de Farmácia - Curitiba - 81781",
+        "area": "Curitiba - PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-curitiba-81781-egalite-gcjlsnye?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-atendente-de-farmacia-curitiba-reposicao-87896-egalite-rghpiflj": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-atendente-de-farmacia-curitiba-reposicao-87896-egalite-rghpiflj",
+        "name": "EGALITE",
+        "role": "Atendente de Farmácia - Curitiba - Reposição - 87896",
+        "area": "Curitiba - PR, Paraná",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-curitiba-reposicao-87896-egalite-rghpiflj?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -2535,6 +2586,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-i-hospital-pequeno-principe-yregrnej": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-i-hospital-pequeno-principe-yregrnej",
+        "name": "Hospital Pequeno Príncipe",
+        "role": "Recepcionista I",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-i-hospital-pequeno-principe-yregrnej?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-balconista-de-farmacia-farmacia-farmatotal-ncs7kf6r": {
       "visto": "2026-12-18",
       "fonte": "freehire",
@@ -2601,6 +2669,23 @@
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13037364": {
+      "visto": "2026-12-18",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "gupy-13037364",
+        "name": "DaVita Tratamento Renal - Serviços Assistenciais aos Pacientes",
+        "role": "Técnico de Enfermagem",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://servicosassistenciais.gupy.io/job/eyJqb2JJZCI6MTMwMzczNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
     "gupy-13042459": {
@@ -3113,6 +3198,23 @@
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
+    "gupy-12980744": {
+      "visto": "2026-12-18",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "gupy-12980744",
+        "name": "Hospital Universitário Cajuru",
+        "role": "Pessoa Auxiliar de Enfermagem Fluxista | HUC",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://hospitaluniversitariocajuru.gupy.io/job/eyJqb2JJZCI6MTI5ODA3NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
     "gupy-12945136": {
       "visto": "2026-12-18",
       "fonte": "gupy",
@@ -3261,6 +3363,23 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://rdsaude-farmacia.gupy.io/job/eyJqb2JJZCI6MTI4MjkxOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13027763": {
+      "visto": "2026-12-18",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "gupy-13027763",
+        "name": "Carreiras Pilar Hospital",
+        "role": "Recepcionista / Pilar Hospital",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTMwMjc3NjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
