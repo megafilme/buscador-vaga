@@ -187,21 +187,21 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-secretario-a-adjunto-grupo-positivo-hnyayfsu": {
+    "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd": {
       "visto": "2026-12-18",
       "fonte": "freehire",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
+      "score": 45,
+      "categoria": "Escola / educação infantil",
       "vaga": {
-        "id": "api-secretario-a-adjunto-grupo-positivo-hnyayfsu",
-        "name": "Grupo Positivo",
-        "role": "SECRETÁRIO(A) ADJUNTO",
-        "area": "Curitiba, PR, Brasil",
+        "id": "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd",
+        "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
+        "role": "Auxiliar de Sala de Exame",
+        "area": "Curitiba, PR",
         "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/secretario-a-adjunto-grupo-positivo-hnyayfsu?src=web",
+        "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rdjcrxno?src=web",
         "wa": "",
         "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-auxiliar-de-escritorio-ast-consult-6gje3v7j": {
@@ -219,23 +219,6 @@
         "wa": "",
         "email": "",
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd": {
-      "visto": "2026-12-18",
-      "fonte": "freehire",
-      "score": 45,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd",
-        "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-        "role": "Auxiliar de Sala de Exame",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rdjcrxno?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-auxiliar-de-escritorio-ast-consultoria-mqqd24yd": {
@@ -335,6 +318,23 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/recepcionista-servopa-matriz-servopa-onbtz5e3?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-secretario-a-adjunto-grupo-positivo-hnyayfsu": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 20,
+      "categoria": "Escola — recepção/administrativo",
+      "vaga": {
+        "id": "api-secretario-a-adjunto-grupo-positivo-hnyayfsu",
+        "name": "Grupo Positivo",
+        "role": "SECRETÁRIO(A) ADJUNTO",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/secretario-a-adjunto-grupo-positivo-hnyayfsu?src=web",
         "wa": "",
         "email": "",
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -731,6 +731,23 @@
         "wa": "",
         "email": "",
         "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-tecnico-de-enfermagem-apoio-administrativo-no-cuidado-ao-paciente-yroyhtbl": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-apoio-administrativo-no-cuidado-ao-paciente-yroyhtbl",
+        "name": "Apoio Administrativo no Cuidado ao Paciente",
+        "role": "Técnico de Enfermagem",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-apoio-administrativo-no-cuidado-ao-paciente-yroyhtbl?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-tecnico-de-enfermagem-hospital-costantini-2dubt7wi": {
@@ -1787,6 +1804,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-pp-atendente-de-farmacia-hugo-lange-curitiba-parana-clamed-lojas-q2ymgalj": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-pp-atendente-de-farmacia-hugo-lange-curitiba-parana-clamed-lojas-q2ymgalj",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - HUGO LANGE| CURITIBA/PARANÁ",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-hugo-lange-curitiba-parana-clamed-lojas-q2ymgalj?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-pp-atendente-de-farmacia-pinheirinho-curitiba-pr-clamed-lojas-u4qlpvur": {
       "visto": "2026-12-18",
       "fonte": "freehire",
@@ -2280,6 +2314,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-comercial-rhf-talentos-wgmolewy": {
+      "visto": "2026-12-18",
+      "fonte": "freehire",
+      "score": 40,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-comercial-rhf-talentos-wgmolewy",
+        "name": "Rhf talentos",
+        "role": "Recepcionista Comercial",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-comercial-rhf-talentos-wgmolewy?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-laudos-12x36-diurno-cedip-alto-da-xv-carreiras-vera-cruz-hospital-": {
       "visto": "2026-12-18",
       "fonte": "freehire",
@@ -2671,6 +2722,40 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "gupy-13042190": {
+      "visto": "2026-12-18",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "gupy-13042190",
+        "name": "Carreiras Pilar Hospital",
+        "role": "Técnico de Enfermagem Unidades de Internação / Pilar Hospital",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTMwNDIxOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13053720": {
+      "visto": "2026-12-18",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "gupy-13053720",
+        "name": "Nina Saúde",
+        "role": "Técnico(a) de Enfermagem - Curitiba - PR",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://ninasaude.gupy.io/job/eyJqb2JJZCI6MTMwNTM3MjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
     "gupy-13037364": {
       "visto": "2026-12-18",
       "fonte": "gupy",
@@ -2683,23 +2768,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://servicosassistenciais.gupy.io/job/eyJqb2JJZCI6MTMwMzczNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-13042459": {
-      "visto": "2026-12-18",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-13042459",
-        "name": "Carreiras Pilar Hospital",
-        "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTMwNDI0NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -3045,23 +3113,6 @@
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
-    "gupy-12824313": {
-      "visto": "2026-12-18",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12824313",
-        "name": "Carreiras Pilar Hospital",
-        "role": "Técnico de Enfermagem Unidades de Internação / Pilar Hospital",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI4MjQzMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
     "gupy-12904303": {
       "visto": "2026-12-18",
       "fonte": "gupy",
@@ -3295,6 +3346,23 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTYzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13050367": {
+      "visto": "2026-12-18",
+      "fonte": "gupy",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "gupy-13050367",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - Centro | CURITIBA/PR",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwNTAzNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
