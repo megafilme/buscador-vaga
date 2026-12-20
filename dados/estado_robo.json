@@ -153,40 +153,6 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-assistente-administrativo-cruzeiro-do-sul-educacional-s-a-xni6odxj": {
-      "visto": "2026-12-20",
-      "fonte": "freehire",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "api-assistente-administrativo-cruzeiro-do-sul-educacional-s-a-xni6odxj",
-        "name": "Cruzeiro do Sul Educacional S/A",
-        "role": "ASSISTENTE ADMINISTRATIVO",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/assistente-administrativo-cruzeiro-do-sul-educacional-s-a-xni6odxj?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-assistente-administrativo-npj-cruzeiro-do-sul-educacional-s-a-j55oc7tv": {
-      "visto": "2026-12-20",
-      "fonte": "freehire",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "api-assistente-administrativo-npj-cruzeiro-do-sul-educacional-s-a-j55oc7tv",
-        "name": "Cruzeiro do Sul Educacional S/A",
-        "role": "ASSISTENTE ADMINISTRATIVO (NPJ)",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/assistente-administrativo-npj-cruzeiro-do-sul-educacional-s-a-j55oc7tv?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd": {
       "visto": "2026-12-20",
       "fonte": "freehire",
@@ -1918,23 +1884,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-boqueirao-curitiba-pr-clamed-lojas-fundx2g6?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy": {
-      "visto": "2026-12-20",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy",
-        "name": "CLAMED Lojas",
-        "role": "(PP) Atendente de Farmácia - CIDADE INDUSTRIIAL | CURITIBA/PR",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-cidade-industriial-curitiba-pr-clamed-lojas-xvkpjpvy?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
