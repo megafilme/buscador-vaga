@@ -276,6 +276,17 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha",
+      "name": "HOSPITAL PEQUENO PRÍNCIPE",
+      "role": "Técnico de Enfermagem",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga",
       "name": "HOSPITAL PEQUENO PRÍNCIPE",
       "role": "Técnico de Enfermagem (centro Cirúrgico)",

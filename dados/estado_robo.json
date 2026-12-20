@@ -306,6 +306,23 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha": {
+      "visto": "2026-12-20",
+      "fonte": "freehire",
+      "score": 45,
+      "categoria": "Enfermagem pediátrica/neonatal",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha",
+        "name": "HOSPITAL PEQUENO PRÍNCIPE",
+        "role": "Técnico de Enfermagem",
+        "area": "Curitiba - PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Hospital/maternidade com atendimento infantil. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga": {
       "visto": "2026-12-20",
       "fonte": "freehire",
@@ -682,6 +699,23 @@
         "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha": {
+      "visto": "2026-12-20",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha",
+        "name": "HOSPITAL PEQUENO PRÍNCIPE",
+        "role": "Técnico de Enfermagem",
+        "area": "Curitiba - PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-tecnico-de-enfermagem-apoio-administrativo-no-cuidado-ao-paciente-yroyhtbl": {
       "visto": "2026-12-20",
       "fonte": "freehire",
@@ -779,23 +813,6 @@
         "area": "Curitiba - PR, Paraná",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-aph-90045-egalite-vq7doj3g?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp": {
-      "visto": "2026-12-20",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp",
-        "name": "Carreiras Vera Cruz Hospital",
-        "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hospital-f4jhebjl?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -2122,6 +2139,23 @@
         "area": "Curitiba - PR",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/estagio-recepcionista-clinica-de-diagnostico-realiza-agenciamento-de-mao-de-obra-e-gestao-de-estagios-ltda-shiiaf5m?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-recepcionista-hospital-pequeno-principe-gd2w57s3": {
+      "visto": "2026-12-20",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-hospital-pequeno-principe-gd2w57s3",
+        "name": "HOSPITAL PEQUENO PRÍNCIPE",
+        "role": "Recepcionista",
+        "area": "Curitiba - PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-hospital-pequeno-principe-gd2w57s3?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

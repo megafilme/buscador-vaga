@@ -914,6 +914,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-hospital-pequeno-principe-gd2w57s3",
+      "name": "HOSPITAL PEQUENO PRÍNCIPE",
+      "role": "Recepcionista",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-hospital-pequeno-principe-gd2w57s3?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-clinica-medica-3yw7jtbu",
       "name": "Clínica Médica",
       "role": "Recepcionista",
@@ -1310,6 +1321,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha",
+      "name": "HOSPITAL PEQUENO PRÍNCIPE",
+      "role": "Técnico de Enfermagem",
+      "area": "Curitiba - PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-apoio-administrativo-no-cuidado-ao-paciente-yroyhtbl",
       "name": "Apoio Administrativo no Cuidado ao Paciente",
       "role": "Técnico de Enfermagem",
@@ -1591,17 +1613,6 @@
       "area": "Curitiba - PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-irmandade-da-santa-casa-de-misericordia-de-curitiba-ayvclsoz?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hosp",
-      "name": "Carreiras Vera Cruz Hospital",
-      "role": "Técnico de Enfermagem Pronto Atendimento / Pilar Hospital",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-pronto-atendimento-pilar-hospital-carreiras-vera-cruz-hospital-f4jhebjl?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
