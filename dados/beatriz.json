@@ -243,12 +243,12 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rd",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Auxiliar de Sala de Exame",
-      "area": "Curitiba, PR",
+      "id": "api-assistente-educacional-3o-ano-do-ensino-medio-e-pre-vestibular-grupo-positivo-vk",
+      "name": "Grupo Positivo",
+      "role": "ASSISTENTE EDUCACIONAL – 3º ANO DO ENSINO MÉDIO E PRÉ-VESTIBULAR",
+      "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-rdjcrxno?src=web",
+      "source": "https://freehire.me/api/v1/go/assistente-educacional-3o-ano-do-ensino-medio-e-pre-vestibular-grupo-positivo-vkyor2hs?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -263,6 +263,17 @@
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-inspetor-de-alunos-vicente-machado-grupo-positivo-dwvjs4s7",
+      "name": "Grupo Positivo",
+      "role": "INSPETOR DE ALUNOS - VICENTE MACHADO",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/inspetor-de-alunos-vicente-machado-grupo-positivo-dwvjs4s7?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "gupy-12862031",
@@ -340,28 +351,6 @@
       "wa": "",
       "email": "",
       "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Técnico de Enfermagem/Centro Cirúrgico",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-de-curitiba-yjalghvy?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-pt",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Técnico de Enfermagem - CME",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-ptadotjc?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-auxiliar-administrativo-century-rh-consultoria-bygvbqps",

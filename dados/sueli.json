@@ -100,6 +100,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-13062972",
+      "name": "Farmácias Pague Menos",
+      "role": "Atendente de Farmácia - Cabral - Curitiba PR",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://paguemenosextrafarma.gupy.io/job/eyJqb2JJZCI6MTMwNjI5NzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-de-farmacia-campo-comprido-curitiba-pr-farmacias-pague-menos-dxnee6hs",
       "name": "Farmácias Pague Menos",
       "role": "Atendente de Farmácia | Campo Comprido - Curitiba/PR",
@@ -298,12 +309,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-farmacia-hospital-das-nacoes-odexal3m",
+      "id": "api-auxiliar-de-farmacia-hospital-das-nacoes-tiaqlfda",
       "name": "HOSPITAL DAS NAÇÕES",
       "role": "Auxiliar de Farmácia",
       "area": "Curitiba, PR",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-hospital-das-nacoes-odexal3m?src=web",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-hospital-das-nacoes-tiaqlfda?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -315,17 +326,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-callfarma-qkmrccjy?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-auxiliar-de-farmacia-irmandade-da-santa-casa-de-misericordia-de-curitiba-zh4ttyn",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Auxiliar de Farmácia",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-irmandade-da-santa-casa-de-misericordia-de-curitiba-zh4ttynp?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -848,6 +848,17 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-pp-atendente-de-farmacia-guaira-curitiba-parana-clamed-lojas-ffro2hm3",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - Guaira | Curitiba/Paraná",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-guaira-curitiba-parana-clamed-lojas-ffro2hm3?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-pp-atendente-de-farmacia-hugo-lange-curitiba-parana-clamed-lojas-q2ymgalj",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - HUGO LANGE| CURITIBA/PARANÁ",
@@ -1332,6 +1343,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-tecnico-de-enfermagem-irmandade-da-santa-casa-de-misericordia-de-curitiba-hfucop",
+      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
+      "role": "Técnico de enfermagem",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-irmandade-da-santa-casa-de-misericordia-de-curitiba-hfucopmo?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-tecnico-de-enfermagem-hospital-costantini-2dubt7wi",
       "name": "Hospital Costantini",
       "role": "Técnico de Enfermagem",
@@ -1349,17 +1371,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-das-nacoes-qmrtwrfe?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-irmandade-da-santa-casa-de-misericordia-de-curitiba-5hogfu",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Técnico de enfermagem",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-irmandade-da-santa-casa-de-misericordia-de-curitiba-5hogfuvz?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1464,17 +1475,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Técnico de Enfermagem/Centro Cirúrgico",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-de-curitiba-yjalghvy?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-tecnico-de-enfermagem-centro-cirurgico-pilar-hospital-carreiras-vera-cruz-hospit",
       "name": "Carreiras Vera Cruz Hospital",
       "role": "Técnico de Enfermagem Centro Cirúrgico / Pilar Hospital",
@@ -1495,17 +1495,6 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-pt",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Técnico de Enfermagem - CME",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cme-irmandade-da-santa-casa-de-misericordia-de-curitiba-ptadotjc?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-tecnico-de-enfermagem-cme-pilar-hospital-carreiras-vera-cruz-hospital-rk3kcirr",
