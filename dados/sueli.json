@@ -177,17 +177,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-ltda-mcyvbwjd",
-      "name": "RHF TALENTOS LTDA",
-      "role": "Atendente de Farmácia de Manipulação",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-ltda-mcyvbwjd?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-atendente-de-farmacia-de-manipulacao-botica-alternativa-homeopatia-5yqbmrk3",
       "name": "BOTICA ALTERNATIVA HOMEOPATIA",
       "role": "Atendente de Farmácia de Manipulação",
@@ -1074,17 +1063,6 @@
       "area": "Curitiba, PR, BR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-clinica-de-alto-padrao-rposolutions-3ymyuetz?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-clinica-medica-glasses-santana-costa-ulil65ec",
-      "name": "GLASSES SANTANA COSTA",
-      "role": "Recepcionista ClÍnica Médica",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-ulil65ec?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
