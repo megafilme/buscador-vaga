@@ -1583,6 +1583,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru": {
+      "visto": "2026-12-21",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru",
+        "name": "Rhf talentos",
+        "role": "Atendente de Farmácia de Manipulação",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3": {
       "visto": "2026-12-21",
       "fonte": "freehire",
@@ -1906,6 +1923,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-clinica-medica-glasses-santana-costa-wufwoib4": {
+      "visto": "2026-12-21",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-clinica-medica-glasses-santana-costa-wufwoib4",
+        "name": "GLASSES SANTANA COSTA",
+        "role": "Recepcionista ClÍnica Médica",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-wufwoib4?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-de-clinica-medica-cmp-laser-kl4dyjv5": {
       "visto": "2026-12-21",
       "fonte": "freehire",
@@ -2110,6 +2144,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-rh-curitiba-ngp6l4xx": {
+      "visto": "2026-12-21",
+      "fonte": "freehire",
+      "score": 40,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-rh-curitiba-ngp6l4xx",
+        "name": "Rh curitiba",
+        "role": "RECEPCIONISTA",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-ngp6l4xx?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-hospital-pequeno-principe-gd2w57s3": {
       "visto": "2026-12-21",
       "fonte": "freehire",
@@ -2176,23 +2227,6 @@
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-rh-curitiba-h7nujaxj": {
-      "visto": "2026-12-21",
-      "fonte": "freehire",
-      "score": 40,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-rh-curitiba-h7nujaxj",
-        "name": "Rh curitiba",
-        "role": "RECEPCIONISTA",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-h7nujaxj?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-recepcionista-hospital-costantini-my4uyybu": {
@@ -3295,23 +3329,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://hapvidanditea.gupy.io/job/eyJqb2JJZCI6MTI3OTE0NDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12916387": {
-      "visto": "2026-12-21",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "gupy-12916387",
-        "name": "Carreiras Pilar Hospital",
-        "role": "Auxiliar de Farmácia / Pilar Hospital",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTYzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."

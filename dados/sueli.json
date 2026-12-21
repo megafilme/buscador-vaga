@@ -166,6 +166,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru",
+      "name": "Rhf talentos",
+      "role": "Atendente de Farmácia de Manipulação",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3",
       "name": "RHF Talentos Matriz",
       "role": "Atendente de Farmácia de Manipulação",
@@ -340,17 +351,6 @@
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12916387",
-      "name": "Carreiras Pilar Hospital",
-      "role": "Auxiliar de Farmácia / Pilar Hospital",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://pilarhospital.gupy.io/job/eyJqb2JJZCI6MTI5MTYzODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-auxiliar-de-laboratorio-farmacia-de-manipulacao-rhf-talentos-i4hrudpa",
@@ -1068,6 +1068,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-clinica-medica-glasses-santana-costa-wufwoib4",
+      "name": "GLASSES SANTANA COSTA",
+      "role": "Recepcionista ClÍnica Médica",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-wufwoib4?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-curitiba-leve-saude-ogakhpwu",
       "name": "Leve Saúde",
       "role": "RECEPCIONISTA - CURITIBA",
@@ -1717,6 +1728,17 @@
       "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-rh-curitiba-ngp6l4xx",
+      "name": "Rh curitiba",
+      "role": "RECEPCIONISTA",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-ngp6l4xx?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-shine-up-gestao-de-pessoas-yzhcxkwg",
       "name": "Shine Up Gestão de Pessoas",
       "role": "Recepcionista",
@@ -1734,17 +1756,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-shine-up-hr-w3a6cfci?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-rh-curitiba-h7nujaxj",
-      "name": "Rh curitiba",
-      "role": "RECEPCIONISTA",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-h7nujaxj?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
