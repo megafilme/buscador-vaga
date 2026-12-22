@@ -793,12 +793,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-13050221",
+      "id": "gupy-13068067",
       "name": "CLAMED Lojas",
-      "role": "(PP) Atendente de Farmácia - CENTRO | Curitiba/PR",
+      "role": "(PP) Atendente de Farmácia - CENTRO | CURITIBA/PR",
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
-      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwNTAyMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwNjgwNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -843,6 +843,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-hugo-lange-curitiba-parana-clamed-lojas-q2ymgalj?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-pp-atendente-de-farmacia-hugo-lange-curitiba-pr-clamed-lojas-nkh5dakk",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - HUGO LANGE | CURITIBA/PR -",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-hugo-lange-curitiba-pr-clamed-lojas-nkh5dakk?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

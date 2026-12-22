@@ -374,23 +374,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "gupy-12962094": {
-      "visto": "2026-12-22",
-      "fonte": "gupy",
-      "score": 90,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "gupy-12962094",
-        "name": "Elite",
-        "role": "Inspetor Escolar | Elite - SJP AFONSO PENA/SC",
-        "area": "São José dos Pinhais, Paraná",
-        "zone": "sjp",
-        "source": "https://elite.gupy.io/job/eyJqb2JJZCI6MTI5NjIwOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
     "gupy-12941141": {
       "visto": "2026-12-22",
       "fonte": "gupy",
@@ -1697,6 +1680,23 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-sao-paulo-morumbi-5pwcisng?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-pp-atendente-de-farmacia-hugo-lange-curitiba-pr-clamed-lojas-nkh5dakk": {
+      "visto": "2026-12-22",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-pp-atendente-de-farmacia-hugo-lange-curitiba-pr-clamed-lojas-nkh5dakk",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - HUGO LANGE | CURITIBA/PR -",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-hugo-lange-curitiba-pr-clamed-lojas-nkh5dakk?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -3266,18 +3266,18 @@
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
-    "gupy-13050221": {
+    "gupy-13068067": {
       "visto": "2026-12-22",
       "fonte": "gupy",
       "score": 50,
       "categoria": "Farmácia",
       "vaga": {
-        "id": "gupy-13050221",
+        "id": "gupy-13068067",
         "name": "CLAMED Lojas",
-        "role": "(PP) Atendente de Farmácia - CENTRO | Curitiba/PR",
+        "role": "(PP) Atendente de Farmácia - CENTRO | CURITIBA/PR",
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
-        "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwNTAyMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "source": "https://clamedlojas.gupy.io/job/eyJqb2JJZCI6MTMwNjgwNjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
