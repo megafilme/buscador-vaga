@@ -204,23 +204,6 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-auxiliar-de-escritorio-ast-consultoria-mqqd24yd": {
-      "visto": "2026-12-22",
-      "fonte": "freehire",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "api-auxiliar-de-escritorio-ast-consultoria-mqqd24yd",
-        "name": "AST CONSULTORIA",
-        "role": "Auxiliar de Escritório",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consultoria-mqqd24yd?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-auxiliar-administrativo-century-rh-consultoria-bygvbqps": {
       "visto": "2026-12-22",
       "fonte": "freehire",
@@ -869,18 +852,18 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-chtsebfu": {
+    "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n": {
       "visto": "2026-12-22",
       "fonte": "freehire",
       "score": 50,
       "categoria": "Enfermagem",
       "vaga": {
-        "id": "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-chtsebfu",
+        "id": "api-tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n",
         "name": "Carreiras Vera Cruz Hospital",
         "role": "Técnico de Enfermagem / CEDIP Bom Retiro",
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-chtsebfu?src=web",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-cedip-bom-retiro-carreiras-vera-cruz-hospital-mps3bu4n?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
