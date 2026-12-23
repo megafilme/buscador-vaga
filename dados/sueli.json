@@ -1288,15 +1288,15 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-13049091",
+      "id": "api-recepcionista-pinhais-pr-s3-gestao-em-saude-aczuc6q5",
       "name": "S3 Gestão em Saúde",
       "role": "RECEPCIONISTA - PINHAIS/PR",
-      "area": "Pinhais, Paraná",
+      "area": "Pinhais, PR, Brasil",
       "zone": "pinhais",
-      "source": "https://s3saude.gupy.io/job/eyJqb2JJZCI6MTMwNDkwOTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://freehire.me/api/v1/go/recepcionista-pinhais-pr-s3-gestao-em-saude-aczuc6q5?src=web",
       "wa": "",
       "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-recepcionista-pronto-atendimento-hospital-inc-mycgeufy",
@@ -1321,12 +1321,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha",
+      "id": "api-tecnico-de-enfermagem-hospital-pequeno-principe-tfgjjkec",
       "name": "HOSPITAL PEQUENO PRÍNCIPE",
       "role": "Técnico de Enfermagem",
       "area": "Curitiba - PR",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-pequeno-principe-hw2wkfha?src=web",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-hospital-pequeno-principe-tfgjjkec?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1585,15 +1585,15 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-13050270",
+      "id": "api-tecnico-a-de-enfermagem-pinhais-pr-s3-gestao-em-saude-azrk3gwh",
       "name": "S3 Gestão em Saúde",
       "role": "TÉCNICO (A) DE ENFERMAGEM - PINHAIS/PR",
-      "area": "Pinhais, Paraná",
+      "area": "Pinhais, PR, Brasil",
       "zone": "pinhais",
-      "source": "https://s3saude.gupy.io/job/eyJqb2JJZCI6MTMwNTAyNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-pinhais-pr-s3-gestao-em-saude-azrk3gwh?src=web",
       "wa": "",
       "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-tecnico-de-enfermagem-pronto-atendimento-irmandade-da-santa-casa-de-misericordia",
@@ -1726,6 +1726,17 @@
       "wa": "",
       "email": "",
       "info": "Atendimento em rede de farmácias. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-audibel-3ntkqsgm",
+      "name": "Audibel",
+      "role": "Recepcionista",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-audibel-3ntkqsgm?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-recepcionista-rh-curitiba-ngp6l4xx",
