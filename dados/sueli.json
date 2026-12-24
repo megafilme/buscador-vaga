@@ -188,17 +188,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3",
-      "name": "RHF Talentos Matriz",
-      "role": "Atendente de Farmácia de Manipulação",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-atendente-de-farmacia-de-manipulacao-botica-alternativa-homeopatia-5yqbmrk3",
       "name": "BOTICA ALTERNATIVA HOMEOPATIA",
       "role": "Atendente de Farmácia de Manipulação",
@@ -276,15 +265,15 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-13023102",
+      "id": "api-auxiliar-administrativo-a-recepcionista-de-clinica-clt-curitiba-pr-gran-rejifzfm",
       "name": "Gran",
       "role": "Auxiliar Administrativo(a) - Recepcionista de clínica (CLT) | Curitiba/PR",
-      "area": "Curitiba, Paraná",
+      "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
-      "source": "https://vemsergran.gupy.io/job/eyJqb2JJZCI6MTMwMjMxMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "source": "https://freehire.me/api/v1/go/auxiliar-administrativo-a-recepcionista-de-clinica-clt-curitiba-pr-gran-rejifzfm?src=web",
       "wa": "",
       "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
       "id": "api-auxiliar-de-enfermagem-pr-pagina-de-carreira-nodsenc3",
@@ -1068,6 +1057,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-clinica-medica-glasses-santana-costa-3memqjuv",
+      "name": "GLASSES SANTANA COSTA",
+      "role": "Recepcionista ClÍnica Médica",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-3memqjuv?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-curitiba-leve-saude-ogakhpwu",
       "name": "Leve Saúde",
       "role": "RECEPCIONISTA - CURITIBA",
@@ -1382,17 +1382,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-grupo-positivo-jicvdnmj?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq",
-      "name": "MED4U PARTICIPACOES SOCIETARIAS S/A",
-      "role": "Técnico(a) de Enfermagem",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

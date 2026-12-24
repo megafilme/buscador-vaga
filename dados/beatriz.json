@@ -89,6 +89,17 @@
       "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-13075727",
+      "name": "APG GOV",
+      "role": "2027 - Auxiliar Administrativo | São José dos Pinhais - PR | Exclusiva PCD",
+      "area": "São José dos Pinhais, Paraná",
+      "zone": "sjp",
+      "source": "https://apg-gov.gupy.io/job/eyJqb2JJZCI6MTMwNzU3MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-12936235",
       "name": "Elite",
       "role": "Recepcionista | Elite SJP Afonso Pena",
@@ -342,6 +353,17 @@
       "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-13075705",
+      "name": "APG GOV",
+      "role": "2027 - Auxiliar Administrativo | Curitiba | Exclusiva PCD",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://apg-gov.gupy.io/job/eyJqb2JJZCI6MTMwNzU3MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-atendente-de-cobranca-vozvaga-tambem-destinada-a-pcd-concentrix-otdwyyje",
       "name": "Concentrix",
       "role": "ATENDENTE DE COBRANÇA – VOZVAGA TAMBÉM DESTINADA A PCD",
@@ -359,17 +381,6 @@
       "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/auxiliar-administrativo-century-rh-consultoria-bygvbqps?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-auxiliar-de-escritorio-ast-consult-6gje3v7j",
-      "name": "AST Consult",
-      "role": "Auxiliar de Escritório",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consult-6gje3v7j?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

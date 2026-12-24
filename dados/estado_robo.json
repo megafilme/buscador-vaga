@@ -187,23 +187,6 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-auxiliar-de-escritorio-ast-consult-6gje3v7j": {
-      "visto": "2026-12-24",
-      "fonte": "freehire",
-      "score": 20,
-      "categoria": "Escola — recepção/administrativo",
-      "vaga": {
-        "id": "api-auxiliar-de-escritorio-ast-consult-6gje3v7j",
-        "name": "AST Consult",
-        "role": "Auxiliar de Escritório",
-        "area": "Curitiba - PR, Paraná",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consult-6gje3v7j?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-atendente-de-cobranca-vozvaga-tambem-destinada-a-pcd-concentrix-otdwyyje": {
       "visto": "2026-12-24",
       "fonte": "freehire",
@@ -408,6 +391,23 @@
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
+    "gupy-13075727": {
+      "visto": "2026-12-24",
+      "fonte": "gupy",
+      "score": 65,
+      "categoria": "Escola — recepção/administrativo",
+      "vaga": {
+        "id": "gupy-13075727",
+        "name": "APG GOV",
+        "role": "2027 - Auxiliar Administrativo | São José dos Pinhais - PR | Exclusiva PCD",
+        "area": "São José dos Pinhais, Paraná",
+        "zone": "sjp",
+        "source": "https://apg-gov.gupy.io/job/eyJqb2JJZCI6MTMwNzU3MjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
     "gupy-12948335": {
       "visto": "2026-12-24",
       "fonte": "gupy",
@@ -474,6 +474,23 @@
         "wa": "",
         "email": "",
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
+    "gupy-13075705": {
+      "visto": "2026-12-24",
+      "fonte": "gupy",
+      "score": 20,
+      "categoria": "Escola — recepção/administrativo",
+      "vaga": {
+        "id": "gupy-13075705",
+        "name": "APG GOV",
+        "role": "2027 - Auxiliar Administrativo | Curitiba | Exclusiva PCD",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://apg-gov.gupy.io/job/eyJqb2JJZCI6MTMwNzU3MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
     "gupy-12948168": {
@@ -966,23 +983,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-grupo-positivo-jicvdnmj?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq": {
-      "visto": "2026-12-24",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "api-tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq",
-        "name": "MED4U PARTICIPACOES SOCIETARIAS S/A",
-        "role": "Técnico(a) de Enfermagem",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-med4u-participacoes-societarias-s-a-njhyhcoq?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1515,23 +1515,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3": {
-      "visto": "2026-12-24",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3",
-        "name": "RHF Talentos Matriz",
-        "role": "Atendente de Farmácia de Manipulação",
-        "area": "Curitiba - PR, Paraná",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-matriz-ooyu2rf3?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-atendente-de-farmacia-uberaba-curitiba-pr-farmacias-pague-menos-saegwi7j": {
       "visto": "2026-12-24",
       "fonte": "freehire",
@@ -1872,6 +1855,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-clinica-medica-glasses-santana-costa-3memqjuv": {
+      "visto": "2026-12-24",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-clinica-medica-glasses-santana-costa-3memqjuv",
+        "name": "GLASSES SANTANA COSTA",
+        "role": "Recepcionista ClÍnica Médica",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-3memqjuv?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-de-clinica-medica-cmp-laser-kl4dyjv5": {
       "visto": "2026-12-24",
       "fonte": "freehire",
@@ -2071,6 +2071,23 @@
         "area": "Curitiba - PR",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/estagio-recepcionista-clinica-de-diagnostico-realiza-agenciamento-de-mao-de-obra-e-gestao-de-estagios-ltda-shiiaf5m?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-auxiliar-administrativo-a-recepcionista-de-clinica-clt-curitiba-pr-gran-rejifzfm": {
+      "visto": "2026-12-24",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-auxiliar-administrativo-a-recepcionista-de-clinica-clt-curitiba-pr-gran-rejifzfm",
+        "name": "Gran",
+        "role": "Auxiliar Administrativo(a) - Recepcionista de clínica (CLT) | Curitiba/PR",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/auxiliar-administrativo-a-recepcionista-de-clinica-clt-curitiba-pr-gran-rejifzfm?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -3329,23 +3346,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://rdsaude-farmacia.gupy.io/job/eyJqb2JJZCI6MTI4MjkxOTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-13023102": {
-      "visto": "2026-12-24",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "gupy-13023102",
-        "name": "Gran",
-        "role": "Auxiliar Administrativo(a) - Recepcionista de clínica (CLT) | Curitiba/PR",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://vemsergran.gupy.io/job/eyJqb2JJZCI6MTMwMjMxMDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
