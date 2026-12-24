@@ -1255,6 +1255,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-recepcionista-pcd-hospital-costantini-tfep7wt2",
+      "name": "Hospital Costantini",
+      "role": "Recepcionista PCD",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-pcd-hospital-costantini-tfep7wt2?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-recepcionista-pilar-hospital-carreiras-vera-cruz-hospital-sigr3y6o",
       "name": "Carreiras Vera Cruz Hospital",
       "role": "Recepcionista / Pilar Hospital",

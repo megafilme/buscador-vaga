@@ -2263,6 +2263,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-pcd-hospital-costantini-tfep7wt2": {
+      "visto": "2026-12-24",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-pcd-hospital-costantini-tfep7wt2",
+        "name": "Hospital Costantini",
+        "role": "Recepcionista PCD",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-pcd-hospital-costantini-tfep7wt2?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-pronto-atendimento-hospital-inc-mycgeufy": {
       "visto": "2026-12-24",
       "fonte": "freehire",
