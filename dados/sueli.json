@@ -1068,17 +1068,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-clinica-medica-glasses-santana-costa-wufwoib4",
-      "name": "GLASSES SANTANA COSTA",
-      "role": "Recepcionista ClÍnica Médica",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-wufwoib4?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-curitiba-leve-saude-ogakhpwu",
       "name": "Leve Saúde",
       "role": "RECEPCIONISTA - CURITIBA",
@@ -1470,17 +1459,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-hospital-pequeno-principe-6kac4gga?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE CURITIBA",
-      "role": "Técnico de Enfermagem/Centro Cirúrgico",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-de-curitiba-34x2dryv?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

@@ -243,17 +243,6 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-3g",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE CURITIBA",
-      "role": "Auxiliar de Sala de Exame",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-de-exame-irmandade-da-santa-casa-de-misericordia-de-curitiba-3gtqe4hx?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "gupy-12948168",
       "name": "Elite",
       "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite Curitiba Novo Mundo | PR",
@@ -353,17 +342,6 @@
       "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-d",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICORDIA DE CURITIBA",
-      "role": "Técnico de Enfermagem/Centro Cirúrgico",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-centro-cirurgico-irmandade-da-santa-casa-de-misericordia-de-curitiba-34x2dryv?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Foco infantil citado só na descrição; confirme o setor. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-atendente-de-cobranca-vozvaga-tambem-destinada-a-pcd-concentrix-otdwyyje",
       "name": "Concentrix",
       "role": "ATENDENTE DE COBRANÇA – VOZVAGA TAMBÉM DESTINADA A PCD",
@@ -392,17 +370,6 @@
       "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consult-6gje3v7j?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-servopa-matriz-servopa-onbtz5e3",
-      "name": "SERVOPA",
-      "role": "Recepcionista - Servopa Matriz",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-servopa-matriz-servopa-onbtz5e3?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
