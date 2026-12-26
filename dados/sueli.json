@@ -331,6 +331,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-auxiliar-de-farmacia-irmandade-da-santa-casa-de-misericordia-de-curitiba-ognuxpd",
+      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
+      "role": "Auxiliar de Farmácia",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-irmandade-da-santa-casa-de-misericordia-de-curitiba-ognuxpd7?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-auxiliar-de-farmacia-callfarma-qkmrccjy",
       "name": "Callfarma",
       "role": "Auxiliar de farmácia",
@@ -1046,12 +1057,12 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-clinica-medica-glasses-santana-costa-3memqjuv",
+      "id": "api-recepcionista-clinica-medica-glasses-santana-costa-nuzcppgc",
       "name": "GLASSES SANTANA COSTA",
       "role": "Recepcionista ClÍnica Médica",
-      "area": "Curitiba, PR, Brasil",
+      "area": "Curitiba - PR, Paraná",
       "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-3memqjuv?src=web",
+      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-medica-glasses-santana-costa-nuzcppgc?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1096,6 +1107,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-estagio-realiza-integracao-e-gestao-de-estagios-nnnmgibp?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-de-clinica-de-fisioterapia-clinica-cinse-7qkpi3a6",
+      "name": "CLINICA CINSE",
+      "role": "Recepcionista de clínica de fisioterapia",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-de-clinica-de-fisioterapia-clinica-cinse-7qkpi3a6?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
