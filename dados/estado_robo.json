@@ -34,6 +34,23 @@
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent": {
+      "visto": "2026-12-26",
+      "fonte": "freehire",
+      "score": 100,
+      "categoria": "Escola / educação infantil",
+      "vaga": {
+        "id": "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent",
+        "name": "Colégio Nota 10",
+        "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite São José dos Pinhais - Centro | PR",
+        "area": "São José dos Pinhais, PR, Brasil",
+        "zone": "sjp",
+        "source": "https://freehire.me/api/v1/go/elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-centro-pr-colegio-nota-10-5ib3m4yf?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-secretario-escolar-elite-sao-jose-dos-pinhais-colegio-nota-10-5lpeitko": {
       "visto": "2026-12-26",
       "fonte": "freehire",
@@ -63,23 +80,6 @@
         "area": "São José dos Pinhais, PR, Brasil",
         "zone": "sjp",
         "source": "https://freehire.me/api/v1/go/recepcionista-elite-sjp-afonso-pena-colegio-nota-10-tznv7tlh?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent": {
-      "visto": "2026-12-26",
-      "fonte": "freehire",
-      "score": 100,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent",
-        "name": "Colégio Nota 10",
-        "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite São José dos Pinhais - Centro | PR",
-        "area": "São José dos Pinhais, PR, Brasil",
-        "zone": "sjp",
-        "source": "https://freehire.me/api/v1/go/elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-centro-pr-colegio-nota-10-5ib3m4yf?src=web",
         "wa": "",
         "email": "",
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
