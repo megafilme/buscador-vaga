@@ -265,17 +265,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-enfermagem-pr-pagina-de-carreira-nodsenc3",
-      "name": "Página de Carreira",
-      "role": "AUXILIAR DE ENFERMAGEM | PR",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-enfermagem-pr-pagina-de-carreira-nodsenc3?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-auxiliar-de-enfermagem-unidade-de-internacao-irmandade-da-santa-casa-de-miserico",
       "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
       "role": "Auxiliar de Enfermagem | Unidade de Internação",
