@@ -665,23 +665,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh": {
-      "visto": "2026-12-27",
-      "fonte": "freehire",
-      "score": 40,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh",
-        "name": "Novare RH",
-        "role": "Recepcionista JR/PL | Cajuru, Curitiba",
-        "area": "Pinhais, Paraná, Brazil",
-        "zone": "pinhais",
-        "source": "https://freehire.me/api/v1/go/recepcionista-jr-pl-cajuru-curitiba-novare-rh-znxfjtgh?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-recepcionista-facial-clin-odontologia-avancada-fnra3k4v": {
       "visto": "2026-12-27",
       "fonte": "freehire",
