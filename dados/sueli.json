@@ -177,17 +177,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-atendente-de-farmacia-de-manipulacao-botica-alternativa-homeopatia-5yqbmrk3",
-      "name": "BOTICA ALTERNATIVA HOMEOPATIA",
-      "role": "Atendente de Farmácia de Manipulação",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-botica-alternativa-homeopatia-5yqbmrk3?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "gupy-12829600",
       "name": "RD Saúde - Farmácias",
       "role": "Atendente de Farmácia - Pinhais",
@@ -1008,17 +997,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-clinica-de-alto-padrao-instituto-giorgio-baretta-dk2iu6ir?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-clinica-de-alto-padrao-rposolutions-3ymyuetz",
-      "name": "rposolutions",
-      "role": "Recepcionista | Clínica de Alto Padrão",
-      "area": "Curitiba, PR, BR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-de-alto-padrao-rposolutions-3ymyuetz?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
