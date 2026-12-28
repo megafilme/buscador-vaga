@@ -111,6 +111,17 @@
       "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "gupy-13060785",
+      "name": "Colégio Católica Curitiba",
+      "role": "Auxiliar de Sala",
+      "area": "Curitiba, Paraná",
+      "zone": "curitiba",
+      "source": "https://colegiocatolicacuritiba.gupy.io/job/eyJqb2JJZCI6MTMwNjA3ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-curitiba-novo-mundo-pr-co",
       "name": "Colégio Nota 10",
       "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite Curitiba Novo Mundo | PR",

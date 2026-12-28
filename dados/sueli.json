@@ -375,6 +375,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-dc-atendente-de-farmacia-agua-verde-curitiba-pr-clamed-lojas-dkvqmjlh",
+      "name": "CLAMED Lojas",
+      "role": "(DC) Atendente de Farmácia - Água Verde | Curitiba/PR",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/dc-atendente-de-farmacia-agua-verde-curitiba-pr-clamed-lojas-dkvqmjlh?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-dc-atendente-de-farmacia-portao-curitiba-pr-clamed-lojas-2odtvms4",
       "name": "CLAMED Lojas",
       "role": "(DC) Atendente de Farmácia - PORTÃO | CURITIBA/PR",
@@ -1503,6 +1514,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-home-care-medilar-emergencias-medicas-campinas-ssaekkb6?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-tecnico-de-enfermagem-inc-imagem-hospital-inc-zotjttm3",
+      "name": "Hospital INC",
+      "role": "Técnico de Enfermagem - INC Imagem",
+      "area": "Curitiba, PR",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-inc-imagem-hospital-inc-zotjttm3?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."

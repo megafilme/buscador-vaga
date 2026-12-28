@@ -1,5 +1,22 @@
 {
   "beatriz": {
+    "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-": {
+      "visto": "2026-12-28",
+      "fonte": "freehire",
+      "score": 45,
+      "categoria": "Escola / educação infantil",
+      "vaga": {
+        "id": "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-",
+        "name": "Instituto Transforma Edu",
+        "role": "2027 - Professor de Apoio Educacional Especializado | Curitiba",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-edu-s7coaufz?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-afon": {
       "visto": "2026-12-28",
       "fonte": "freehire",
@@ -12,23 +29,6 @@
         "area": "São José dos Pinhais, PR, Brasil",
         "zone": "sjp",
         "source": "https://freehire.me/api/v1/go/elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-afonso-pena-pr-colegio-nota-10-qedbrczb?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent": {
-      "visto": "2026-12-28",
-      "fonte": "freehire",
-      "score": 100,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent",
-        "name": "Colégio Nota 10",
-        "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite São José dos Pinhais - Centro | PR",
-        "area": "São José dos Pinhais, PR, Brasil",
-        "zone": "sjp",
-        "source": "https://freehire.me/api/v1/go/elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-centro-pr-colegio-nota-10-5ib3m4yf?src=web",
         "wa": "",
         "email": "",
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -68,21 +68,21 @@
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-": {
+    "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent": {
       "visto": "2026-12-28",
       "fonte": "freehire",
-      "score": 45,
+      "score": 100,
       "categoria": "Escola / educação infantil",
       "vaga": {
-        "id": "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-",
-        "name": "Instituto Transforma Edu",
-        "role": "2027 - Professor de Apoio Educacional Especializado | Curitiba",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-edu-s7coaufz?src=web",
+        "id": "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-cent",
+        "name": "Colégio Nota 10",
+        "role": "Elite 2027 | Estagiário Auxiliar de Turma/Mediador - Elite São José dos Pinhais - Centro | PR",
+        "area": "São José dos Pinhais, PR, Brasil",
+        "zone": "sjp",
+        "source": "https://freehire.me/api/v1/go/elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-centro-pr-colegio-nota-10-5ib3m4yf?src=web",
         "wa": "",
         "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+        "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-professor-a-auxiliar-educacao-infantil-grupo-positivo-4qr4hzzg": {
@@ -476,6 +476,23 @@
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
       }
     },
+    "gupy-13060785": {
+      "visto": "2026-12-28",
+      "fonte": "gupy",
+      "score": 55,
+      "categoria": "Escola / educação infantil",
+      "vaga": {
+        "id": "gupy-13060785",
+        "name": "Colégio Católica Curitiba",
+        "role": "Auxiliar de Sala",
+        "area": "Curitiba, Paraná",
+        "zone": "curitiba",
+        "source": "https://colegiocatolicacuritiba.gupy.io/job/eyJqb2JJZCI6MTMwNjA3ODUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
+      }
+    },
     "gupy-12862031": {
       "visto": "2026-12-28",
       "fonte": "gupy",
@@ -779,6 +796,23 @@
         "area": "Curitiba - PR",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-medilar-emergencias-medicas-campinas-5lslwuch?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-tecnico-de-enfermagem-inc-imagem-hospital-inc-zotjttm3": {
+      "visto": "2026-12-28",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Enfermagem",
+      "vaga": {
+        "id": "api-tecnico-de-enfermagem-inc-imagem-hospital-inc-zotjttm3",
+        "name": "Hospital INC",
+        "role": "Técnico de Enfermagem - INC Imagem",
+        "area": "Curitiba, PR",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/tecnico-de-enfermagem-inc-imagem-hospital-inc-zotjttm3?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1595,6 +1629,23 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-sao-paulo-morumbi-5pwcisng?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-dc-atendente-de-farmacia-agua-verde-curitiba-pr-clamed-lojas-dkvqmjlh": {
+      "visto": "2026-12-28",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-dc-atendente-de-farmacia-agua-verde-curitiba-pr-clamed-lojas-dkvqmjlh",
+        "name": "CLAMED Lojas",
+        "role": "(DC) Atendente de Farmácia - Água Verde | Curitiba/PR",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/dc-atendente-de-farmacia-agua-verde-curitiba-pr-clamed-lojas-dkvqmjlh?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
