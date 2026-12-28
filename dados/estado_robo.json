@@ -1,22 +1,5 @@
 {
   "beatriz": {
-    "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-": {
-      "visto": "2026-12-28",
-      "fonte": "freehire",
-      "score": 45,
-      "categoria": "Escola / educação infantil",
-      "vaga": {
-        "id": "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-",
-        "name": "Instituto Transforma Edu",
-        "role": "2027 - Professor de Apoio Educacional Especializado | Curitiba",
-        "area": "Curitiba, PR, Brasil",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-edu-s7coaufz?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-elite-2027-estagiario-auxiliar-de-turma-mediador-elite-sao-jose-dos-pinhais-afon": {
       "visto": "2026-12-28",
       "fonte": "freehire",
@@ -83,6 +66,23 @@
         "wa": "",
         "email": "",
         "info": "Endereço da escola não confirmado; verificar proximidade da Colônia Rio Grande. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-": {
+      "visto": "2026-12-28",
+      "fonte": "freehire",
+      "score": 45,
+      "categoria": "Escola / educação infantil",
+      "vaga": {
+        "id": "api-2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-",
+        "name": "Instituto Transforma Edu",
+        "role": "2027 - Professor de Apoio Educacional Especializado | Curitiba",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/2027-professor-de-apoio-educacional-especializado-curitiba-instituto-transforma-edu-s7coaufz?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-professor-a-auxiliar-educacao-infantil-grupo-positivo-4qr4hzzg": {
@@ -1464,23 +1464,6 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
-    "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru": {
-      "visto": "2026-12-28",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Farmácia",
-      "vaga": {
-        "id": "api-atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru",
-        "name": "Rhf talentos",
-        "role": "Atendente de Farmácia de Manipulação",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/atendente-de-farmacia-de-manipulacao-rhf-talentos-cl4jdhru?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
     "api-atendente-de-farmacia-uberaba-curitiba-pr-farmacias-pague-menos-saegwi7j": {
       "visto": "2026-12-28",
       "fonte": "freehire",
@@ -2292,23 +2275,6 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/recepcionista-6237-chawork-jml2y3gw?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-comercial-rhf-talentos-wgmolewy": {
-      "visto": "2026-12-28",
-      "fonte": "freehire",
-      "score": 40,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-comercial-rhf-talentos-wgmolewy",
-        "name": "Rhf talentos",
-        "role": "Recepcionista Comercial",
-        "area": "Curitiba, PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-comercial-rhf-talentos-wgmolewy?src=web",
         "wa": "",
         "email": "",
         "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
