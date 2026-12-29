@@ -760,6 +760,17 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-pp-atendente-de-farmacia-capao-raso-curitiba-parana-clamed-lojas-soglatn2",
+      "name": "CLAMED Lojas",
+      "role": "(PP) Atendente de Farmácia - CAPÃO RASO | CURITIBA/PARANÁ",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-capao-raso-curitiba-parana-clamed-lojas-soglatn2?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "gupy-13068067",
       "name": "CLAMED Lojas",
       "role": "(PP) Atendente de Farmácia - CENTRO | CURITIBA/PR",
@@ -1585,34 +1596,12 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "gupy-12857643",
-      "name": "hapvidandi (Gupy)",
-      "role": "TECNICO ENFERMAGEM HOSPITALAR- MATERNIDADE - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTc2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "gupy-12904303",
       "name": "hapvidandi (Gupy)",
       "role": "TECNICO ENFERMAGEM HOSPITALAR - PRONTO SOCORRO - HOSPITAL ONIX MATEUS LEME",
       "area": "Curitiba, Paraná",
       "zone": "curitiba",
       "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI5MDQzMDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "gupy-12857858",
-      "name": "hapvidandi (Gupy)",
-      "role": "TECNICO ENFERMAGEM HOSPITALAR- UTI NEONATAL - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-      "area": "Curitiba, Paraná",
-      "zone": "curitiba",
-      "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTc4NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."

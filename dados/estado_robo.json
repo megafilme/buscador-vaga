@@ -153,6 +153,23 @@
         "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-auxiliar-de-sala-colegio-catolica-brasilia-jl2i4l5b": {
+      "visto": "2026-12-29",
+      "fonte": "freehire",
+      "score": 55,
+      "categoria": "Escola / educação infantil",
+      "vaga": {
+        "id": "api-auxiliar-de-sala-colegio-catolica-brasilia-jl2i4l5b",
+        "name": "Colégio Católica Brasília",
+        "role": "Auxiliar de Sala",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/auxiliar-de-sala-colegio-catolica-brasilia-jl2i4l5b?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-inspetor-de-alunos-vicente-machado-grupo-positivo-dwvjs4s7": {
       "visto": "2026-12-29",
       "fonte": "freehire",
@@ -590,40 +607,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTgxMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12857858": {
-      "visto": "2026-12-29",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem pediátrica/neonatal",
-      "vaga": {
-        "id": "gupy-12857858",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM HOSPITALAR- UTI NEONATAL - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTc4NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12857643": {
-      "visto": "2026-12-29",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem pediátrica/neonatal",
-      "vaga": {
-        "id": "gupy-12857643",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM HOSPITALAR- MATERNIDADE - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTc2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
@@ -1629,6 +1612,23 @@
         "area": "Curitiba, PR, Brasil",
         "zone": "curitiba",
         "source": "https://freehire.me/api/v1/go/atendente-farmacia-de-manipulacao-1355-rhf-sao-paulo-morumbi-5pwcisng?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
+    "api-pp-atendente-de-farmacia-capao-raso-curitiba-parana-clamed-lojas-soglatn2": {
+      "visto": "2026-12-29",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Farmácia",
+      "vaga": {
+        "id": "api-pp-atendente-de-farmacia-capao-raso-curitiba-parana-clamed-lojas-soglatn2",
+        "name": "CLAMED Lojas",
+        "role": "(PP) Atendente de Farmácia - CAPÃO RASO | CURITIBA/PARANÁ",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/pp-atendente-de-farmacia-capao-raso-curitiba-parana-clamed-lojas-soglatn2?src=web",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -3091,40 +3091,6 @@
         "area": "Curitiba, Paraná",
         "zone": "curitiba",
         "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTgxMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12857858": {
-      "visto": "2026-12-29",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12857858",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM HOSPITALAR- UTI NEONATAL - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTc4NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
-      }
-    },
-    "gupy-12857643": {
-      "visto": "2026-12-29",
-      "fonte": "gupy",
-      "score": 50,
-      "categoria": "Enfermagem",
-      "vaga": {
-        "id": "gupy-12857643",
-        "name": "hapvidandi (Gupy)",
-        "role": "TECNICO ENFERMAGEM HOSPITALAR- MATERNIDADE - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-        "area": "Curitiba, Paraná",
-        "zone": "curitiba",
-        "source": "https://hapvidandi.gupy.io/job/eyJqb2JJZCI6MTI4NTc2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
         "wa": "",
         "email": "",
         "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
