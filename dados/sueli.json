@@ -1739,17 +1739,6 @@
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-faculdade-life-recursos-humanos-o3zthore",
-      "name": "LIFE RECURSOS HUMANOS",
-      "role": "Recepcionista Faculdade",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-faculdade-life-recursos-humanos-o3zthore?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-jr-pl-novare-rh-3yh5rm32",
       "name": "Novare rh",
       "role": "Recepcionista JR/PL",
