@@ -386,6 +386,17 @@
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
+      "id": "api-auxiliar-de-escritorio-ast-consultoria-so4tzmbj",
+      "name": "AST CONSULTORIA",
+      "role": "Auxiliar de Escritório",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consultoria-so4tzmbj?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
       "id": "api-secretario-a-adjunto-grupo-positivo-hnyayfsu",
       "name": "Grupo Positivo",
       "role": "SECRETÁRIO(A) ADJUNTO",

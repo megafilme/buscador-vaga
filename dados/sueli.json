@@ -309,17 +309,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-farmacia-de-manipulacao-bm-vagas-rimqxgwf",
-      "name": "BM VAGAS",
-      "role": "AUXILIAR DE FARMÁCIA DE MANIPULAÇÃO",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-farmacia-de-manipulacao-bm-vagas-rimqxgwf?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-auxiliar-de-laboratorio-farmacia-de-manipulacao-rhf-talentos-i4hrudpa",
       "name": "Rhf talentos",
       "role": "Auxiliar de Laboratório Farmácia de Manipulação",
@@ -370,17 +359,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/balconista-de-farmacia-farmacia-farmatotal-ncs7kf6r?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-balconista-de-farmacia-callfarma-b3rtvkwm",
-      "name": "CALLFARMA",
-      "role": "balconista de farmacia",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/balconista-de-farmacia-callfarma-b3rtvkwm?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -986,6 +964,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-ambulatorial-gi-group-djkp35c4?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-ambulatorial-curitiba-pagina-de-carreira-fpodxe37",
+      "name": "Página de Carreira",
+      "role": "RECEPCIONISTA AMBULATORIAL - CURITIBA",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-ambulatorial-curitiba-pagina-de-carreira-fpodxe37?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1745,6 +1734,17 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-pr-portao-orthodontic-brasil-ebwb6qbb?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-recepcionista-faculdade-life-recursos-humanos-o3zthore",
+      "name": "LIFE RECURSOS HUMANOS",
+      "role": "Recepcionista Faculdade",
+      "area": "Curitiba, PR, Brasil",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/recepcionista-faculdade-life-recursos-humanos-o3zthore?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
