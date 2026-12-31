@@ -2008,6 +2008,23 @@
         "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
+    "api-recepcionista-hospital-pequeno-principe-yxnlp2ck": {
+      "visto": "2026-12-30",
+      "fonte": "freehire",
+      "score": 50,
+      "categoria": "Recepção saúde",
+      "vaga": {
+        "id": "api-recepcionista-hospital-pequeno-principe-yxnlp2ck",
+        "name": "HOSPITAL PEQUENO PRÍNCIPE",
+        "role": "Recepcionista",
+        "area": "Curitiba, PR, Brasil",
+        "zone": "curitiba",
+        "source": "https://freehire.me/api/v1/go/recepcionista-hospital-pequeno-principe-yxnlp2ck?src=web",
+        "wa": "",
+        "email": "",
+        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+      }
+    },
     "api-recepcionista-audibel-3ntkqsgm": {
       "visto": "2026-12-30",
       "fonte": "freehire",
@@ -2040,23 +2057,6 @@
         "wa": "",
         "email": "",
         "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-      }
-    },
-    "api-recepcionista-hospital-pequeno-principe-gd2w57s3": {
-      "visto": "2026-12-30",
-      "fonte": "freehire",
-      "score": 50,
-      "categoria": "Recepção saúde",
-      "vaga": {
-        "id": "api-recepcionista-hospital-pequeno-principe-gd2w57s3",
-        "name": "HOSPITAL PEQUENO PRÍNCIPE",
-        "role": "Recepcionista",
-        "area": "Curitiba - PR",
-        "zone": "curitiba",
-        "source": "https://freehire.me/api/v1/go/recepcionista-hospital-pequeno-principe-gd2w57s3?src=web",
-        "wa": "",
-        "email": "",
-        "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
       }
     },
     "api-recepcionista-shine-up-gestao-de-pessoas-yzhcxkwg": {
