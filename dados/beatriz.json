@@ -177,28 +177,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-enfermagem-hospitalar-maternidade-hospital-e-maternidade-santa-brigida-p",
-      "name": "Página de Carreira",
-      "role": "TECNICO ENFERMAGEM HOSPITALAR- MATERNIDADE - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-enfermagem-hospitalar-maternidade-hospital-e-maternidade-santa-brigida-pagina-de-carreira-sdbyd3mj?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-tecnico-enfermagem-hospitalar-uti-neonatal-hospital-e-maternidade-santa-brigida-",
-      "name": "Página de Carreira",
-      "role": "TECNICO ENFERMAGEM HOSPITALAR- UTI NEONATAL - HOSPITAL E MATERNIDADE SANTA BRIGIDA",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/tecnico-enfermagem-hospitalar-uti-neonatal-hospital-e-maternidade-santa-brigida-pagina-de-carreira-b26wumnu?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "gupy-12858133",
       "name": "hapvidandi (Gupy)",
       "role": "TECNICO ENFERMAGEM HOSPITALAR - UTI PEDIATRICA - HOSPITAL ONIX BATEL",
@@ -359,6 +337,17 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/atendente-de-cobranca-vozvaga-tambem-destinada-a-pcd-concentrix-otdwyyje?src=web",
+      "wa": "",
+      "email": "",
+      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
+    },
+    {
+      "id": "api-auxiliar-de-escritorio-ast-consult-zs7y3xm7",
+      "name": "AST Consult",
+      "role": "Auxiliar de Escritório",
+      "area": "Curitiba - PR, Paraná",
+      "zone": "curitiba",
+      "source": "https://freehire.me/api/v1/go/auxiliar-de-escritorio-ast-consult-zs7y3xm7?src=web",
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
