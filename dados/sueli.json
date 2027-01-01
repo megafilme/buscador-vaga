@@ -870,17 +870,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-clinica-de-cirurgia-plastica-al65r6cr",
-      "name": "Clínica de Cirurgia Plástica",
-      "role": "Recepcionista",
-      "area": "Curitiba, Paraná, Brazil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-clinica-de-cirurgia-plastica-al65r6cr?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-hospital-das-nacoes-o62o5j7j",
       "name": "HOSPITAL DAS NAÇÕES",
       "role": "Recepcionista",
@@ -1629,17 +1618,6 @@
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-shine-up-gestao-de-pessoas-yzhcxkwg",
-      "name": "Shine Up Gestão de Pessoas",
-      "role": "Recepcionista",
-      "area": "Curitiba - PR, Paraná",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-shine-up-gestao-de-pessoas-yzhcxkwg?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-shine-up-hr-w3a6cfci",
       "name": "SHINE UP HR",
       "role": "Recepcionista",
@@ -1712,17 +1690,6 @@
       "area": "Curitiba, PR, Brasil",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-curitiba-pr-portao-orthodontic-brasil-ebwb6qbb?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-jr-pl-novare-rh-3yh5rm32",
-      "name": "Novare rh",
-      "role": "Recepcionista JR/PL",
-      "area": "Curitiba, PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-jr-pl-novare-rh-3yh5rm32?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
