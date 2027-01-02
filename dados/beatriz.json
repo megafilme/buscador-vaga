@@ -362,17 +362,6 @@
       "wa": "",
       "email": "",
       "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-secretario-a-adjunto-grupo-positivo-hnyayfsu",
-      "name": "Grupo Positivo",
-      "role": "SECRETÁRIO(A) ADJUNTO",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/secretario-a-adjunto-grupo-positivo-hnyayfsu?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Escola em Curitiba (fora de SJP): confira o deslocamento. Escola citada só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     }
   ]
 }
