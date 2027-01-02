@@ -254,17 +254,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-auxiliar-de-enfermagem-unidade-de-internacao-irmandade-da-santa-casa-de-miserico",
-      "name": "IRMANDADE DA SANTA CASA DE MISERICÓRDIA DE CURITIBA",
-      "role": "Auxiliar de Enfermagem | Unidade de Internação",
-      "area": "Curitiba - PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/auxiliar-de-enfermagem-unidade-de-internacao-irmandade-da-santa-casa-de-misericordia-de-curitiba-woto2crs?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-auxiliar-de-farmacia-hospital-pequeno-principe-443e3acf",
       "name": "Hospital Pequeno Príncipe",
       "role": "Auxiliar de Farmácia",
@@ -381,17 +370,6 @@
       "area": "Curitiba - Paraná, BR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/estagio-em-farmacia-departamento-tecnico-1-grifols-6ubc6tjd?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-estagio-recepcionista-clinica-de-diagnostico-realiza-agenciamento-de-mao-de-obra",
-      "name": "REALIZA AGENCIAMENTO DE MAO DE OBRA E GESTAO DE ESTAGIOS LTDA",
-      "role": "ESTÁGIO – RECEPCIONISTA | CLÍNICA DE DIAGNÓSTICO",
-      "area": "Curitiba - PR",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/estagio-recepcionista-clinica-de-diagnostico-realiza-agenciamento-de-mao-de-obra-e-gestao-de-estagios-ltda-shiiaf5m?src=web",
       "wa": "",
       "email": "",
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
@@ -1211,17 +1189,6 @@
       "info": "Vaga obtida via API pública (Gupy). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-recepcionista-pinhais-pr-s3-gestao-em-saude-aczuc6q5",
-      "name": "S3 Gestão em Saúde",
-      "role": "RECEPCIONISTA - PINHAIS/PR",
-      "area": "Pinhais, PR, Brasil",
-      "zone": "pinhais",
-      "source": "https://freehire.me/api/v1/go/recepcionista-pinhais-pr-s3-gestao-em-saude-aczuc6q5?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "api-recepcionista-pronto-atendimento-hospital-inc-mycgeufy",
       "name": "Hospital INC",
       "role": "Recepcionista - Pronto Atendimento",
@@ -1497,17 +1464,6 @@
       "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
     },
     {
-      "id": "api-tecnico-a-de-enfermagem-pinhais-pr-s3-gestao-em-saude-azrk3gwh",
-      "name": "S3 Gestão em Saúde",
-      "role": "TÉCNICO (A) DE ENFERMAGEM - PINHAIS/PR",
-      "area": "Pinhais, PR, Brasil",
-      "zone": "pinhais",
-      "source": "https://freehire.me/api/v1/go/tecnico-a-de-enfermagem-pinhais-pr-s3-gestao-em-saude-azrk3gwh?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
       "id": "gupy-12894468",
       "name": "DaVita Tratamento Renal - Serviços Assistenciais aos Pacientes",
       "role": "Técnico Enfermagem Crônico",
@@ -1602,17 +1558,6 @@
       "area": "Curitiba, PR",
       "zone": "curitiba",
       "source": "https://freehire.me/api/v1/go/recepcionista-rh-curitiba-ngp6l4xx?src=web",
-      "wa": "",
-      "email": "",
-      "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
-    },
-    {
-      "id": "api-recepcionista-shine-up-hr-w3a6cfci",
-      "name": "SHINE UP HR",
-      "role": "Recepcionista",
-      "area": "Curitiba, PR, Brasil",
-      "zone": "curitiba",
-      "source": "https://freehire.me/api/v1/go/recepcionista-shine-up-hr-w3a6cfci?src=web",
       "wa": "",
       "email": "",
       "info": "Contexto de saúde citado só na descrição; confirme o local. Vaga obtida via API pública (FreeHire). Confira a disponibilidade no anúncio."
